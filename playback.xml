@@ -99,13 +99,13 @@
     <programme channel="CCTV1综合" start="20261208040220 +0800" stop="20261208040700 +0800">
         <title lang="zh">前情提要-多喜一家人-第25集</title>
     </programme>
-    <programme channel="CCTV1综合" start="20261208040700 +0800" stop="20261208045915 +0800">
+    <programme channel="CCTV1综合" start="20261208040700 +0800" stop="20261208045935 +0800">
         <title lang="zh">多喜一家人第25集</title>
     </programme>
-    <programme channel="CCTV1综合" start="20261208045915 +0800" stop="20261208050245 +0800">
+    <programme channel="CCTV1综合" start="20261208045935 +0800" stop="20261208050250 +0800">
         <title lang="zh">前情提要-多喜一家人-第26集</title>
     </programme>
-    <programme channel="CCTV1综合" start="20261208050245 +0800" stop="20261208060000 +0800">
+    <programme channel="CCTV1综合" start="20261208050250 +0800" stop="20261208060000 +0800">
         <title lang="zh">多喜一家人第26集</title>
     </programme>
     <programme channel="CCTV1综合" start="20261208060000 +0800" stop="20261208063700 +0800">
@@ -3072,8 +3072,113 @@
     <channel id="广东卫视">
         <display-name lang="zh">广东卫视</display-name>
     </channel>
-    <programme channel="广东卫视" start="20261207080000 +0800" stop="20261208075900 +0800">
-        <title lang="zh"></title>
+    <programme channel="广东卫视" start="20261207073300 +0800" stop="20261207081800 +0800">
+        <title lang="zh">无间(32)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261207081800 +0800" stop="20261207084800 +0800">
+        <title lang="zh">南粤4K画卷</title>
+    </programme>
+    <programme channel="广东卫视" start="20261207084800 +0800" stop="20261207103000 +0800">
+        <title lang="zh">电影</title>
+    </programme>
+    <programme channel="广东卫视" start="20261207103000 +0800" stop="20261207125000 +0800">
+        <title lang="zh">纪录片</title>
+    </programme>
+    <programme channel="广东卫视" start="20261207125000 +0800" stop="20261207133000 +0800">
+        <title lang="zh">我们的婚姻(33)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261207133000 +0800" stop="20261207142000 +0800">
+        <title lang="zh">我们的婚姻(34)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261207142000 +0800" stop="20261207143000 +0800">
+        <title lang="zh">天涯共此诗</title>
+    </programme>
+    <programme channel="广东卫视" start="20261207143000 +0800" stop="20261207145700 +0800">
+        <title lang="zh">广东新闻联播重播</title>
+    </programme>
+    <programme channel="广东卫视" start="20261207145700 +0800" stop="20261207150000 +0800">
+        <title lang="zh">早间天气预报</title>
+    </programme>
+    <programme channel="广东卫视" start="20261207150000 +0800" stop="20261207153000 +0800">
+        <title lang="zh">慢直播:大美南粤</title>
+    </programme>
+    <programme channel="广东卫视" start="20261207153000 +0800" stop="20261207154400 +0800">
+        <title lang="zh">动画:海底小纵队</title>
+    </programme>
+    <programme channel="广东卫视" start="20261207154400 +0800" stop="20261207164700 +0800">
+        <title lang="zh">锁侠(6)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261207164700 +0800" stop="20261207174000 +0800">
+        <title lang="zh">锁侠(7)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261207174000 +0800" stop="20261207183400 +0800">
+        <title lang="zh">锁侠(8)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261207183400 +0800" stop="20261207192600 +0800">
+        <title lang="zh">锁侠(9)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261207192600 +0800" stop="20261207200000 +0800">
+        <title lang="zh">见多食广</title>
+    </programme>
+    <programme channel="广东卫视" start="20261207200000 +0800" stop="20261207202300 +0800">
+        <title lang="zh">午间新闻</title>
+    </programme>
+    <programme channel="广东卫视" start="20261207202300 +0800" stop="20261207211000 +0800">
+        <title lang="zh">山河同在(37)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261207211000 +0800" stop="20261207220400 +0800">
+        <title lang="zh">山河同在(38)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261207220400 +0800" stop="20261207225300 +0800">
+        <title lang="zh">山河同在(39)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261207225300 +0800" stop="20261207234500 +0800">
+        <title lang="zh">山河同在(40)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261207234500 +0800" stop="20261208004300 +0800">
+        <title lang="zh">山河同在(41)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208004300 +0800" stop="20261208014000 +0800">
+        <title lang="zh">山河同在(42)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208014000 +0800" stop="20261208021500 +0800">
+        <title lang="zh">山河同在(43)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208021500 +0800" stop="20261208022300 +0800">
+        <title lang="zh">天涯共此诗</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208022300 +0800" stop="20261208023000 +0800">
+        <title lang="zh">广货行天下·每日新品</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208023000 +0800" stop="20261208025600 +0800">
+        <title lang="zh">广东新闻联播</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208025600 +0800" stop="20261208030000 +0800">
+        <title lang="zh">天气预报</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208030000 +0800" stop="20261208033500 +0800">
+        <title lang="zh">转播中央台新闻联播</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208033500 +0800" stop="20261208042600 +0800">
+        <title lang="zh">交锋(9)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208042600 +0800" stop="20261208052000 +0800">
+        <title lang="zh">交锋(10)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208052000 +0800" stop="20261208054500 +0800">
+        <title lang="zh">晚间新闻</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208054500 +0800" stop="20261208063200 +0800">
+        <title lang="zh">无间(33)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208063200 +0800" stop="20261208072000 +0800">
+        <title lang="zh">无间(34)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208072000 +0800" stop="20261208075000 +0800">
+        <title lang="zh">正义之战</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208075000 +0800" stop="20261208080000 +0800">
+        <title lang="zh">南粤4K画卷</title>
     </programme>
     <channel id="北京卫视">
         <display-name lang="zh">北京卫视</display-name>
