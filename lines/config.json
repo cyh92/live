@@ -24,6 +24,20 @@
                 "type": "list"
             },
             "timeout": 5
+        },        
+        {
+        "key": "配置中心",
+        "name": "配置 • 中心",
+        "type": 3,
+        "jar":"https://qist.wyfc.qzz.io/xiaosa/spider.jar",
+        "api": "csp_Config",
+        "searchable": 0,
+        "changeable": 0,
+        "indexs": 0,
+        "style": {
+            "type": "rect",
+            "ratio": 1.618
+        }
         },
         {
             "key": "AList",
