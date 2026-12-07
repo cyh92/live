@@ -93,20 +93,20 @@
     <programme channel="CCTV1综合" start="20261209030000 +0800" stop="20261209033910 +0800">
         <title lang="zh">新闻联播</title>
     </programme>
-    <programme channel="CCTV1综合" start="20261209033910 +0800" stop="20261209040240 +0800">
+    <programme channel="CCTV1综合" start="20261209033910 +0800" stop="20261209040250 +0800">
         <title lang="zh">焦点访谈</title>
     </programme>
-    <programme channel="CCTV1综合" start="20261209040240 +0800" stop="20261209040700 +0800">
+    <programme channel="CCTV1综合" start="20261209040250 +0800" stop="20261209040700 +0800">
         <title lang="zh">前情提要-多喜一家人-第27集</title>
     </programme>
-    <programme channel="CCTV1综合" start="20261209040700 +0800" stop="20261209045915 +0800">
-        <title lang="zh">多喜一家人27/34</title>
+    <programme channel="CCTV1综合" start="20261209040700 +0800" stop="20261209045920 +0800">
+        <title lang="zh">多喜一家人第27集</title>
     </programme>
-    <programme channel="CCTV1综合" start="20261209045915 +0800" stop="20261209050245 +0800">
+    <programme channel="CCTV1综合" start="20261209045920 +0800" stop="20261209050340 +0800">
         <title lang="zh">前情提要-多喜一家人-第28集</title>
     </programme>
-    <programme channel="CCTV1综合" start="20261209050245 +0800" stop="20261209060000 +0800">
-        <title lang="zh">多喜一家人28/34</title>
+    <programme channel="CCTV1综合" start="20261209050340 +0800" stop="20261209060000 +0800">
+        <title lang="zh">多喜一家人第28集</title>
     </programme>
     <programme channel="CCTV1综合" start="20261209060000 +0800" stop="20261209063615 +0800">
         <title lang="zh">晚间新闻</title>
@@ -3177,8 +3177,104 @@
     <channel id="广东卫视">
         <display-name lang="zh">广东卫视</display-name>
     </channel>
-    <programme channel="广东卫视" start="20261208080000 +0800" stop="20261209075900 +0800">
-        <title lang="zh"></title>
+    <programme channel="广东卫视" start="20261208075000 +0800" stop="20261208081800 +0800">
+        <title lang="zh">南粤4K画卷</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208081800 +0800" stop="20261208095100 +0800">
+        <title lang="zh">羊城暗哨</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208095100 +0800" stop="20261208125000 +0800">
+        <title lang="zh">纪录片</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208125000 +0800" stop="20261208133000 +0800">
+        <title lang="zh">我们的婚姻(35)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208133000 +0800" stop="20261208142000 +0800">
+        <title lang="zh">我们的婚姻(36)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208142000 +0800" stop="20261208143000 +0800">
+        <title lang="zh">天涯共此诗</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208143000 +0800" stop="20261208145700 +0800">
+        <title lang="zh">广东新闻联播重播</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208145700 +0800" stop="20261208150000 +0800">
+        <title lang="zh">早间天气预报</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208150000 +0800" stop="20261208153000 +0800">
+        <title lang="zh">慢直播:大美南粤</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208153000 +0800" stop="20261208154400 +0800">
+        <title lang="zh">动画:海底小纵队</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208154400 +0800" stop="20261208164700 +0800">
+        <title lang="zh">锁侠(10)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208164700 +0800" stop="20261208174000 +0800">
+        <title lang="zh">锁侠(11)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208174000 +0800" stop="20261208183400 +0800">
+        <title lang="zh">锁侠(12)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208183400 +0800" stop="20261208192600 +0800">
+        <title lang="zh">锁侠(13)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208192600 +0800" stop="20261208200000 +0800">
+        <title lang="zh">见多食广</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208200000 +0800" stop="20261208202300 +0800">
+        <title lang="zh">午间新闻</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208202300 +0800" stop="20261208210500 +0800">
+        <title lang="zh">山河同在(44)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208210500 +0800" stop="20261208215800 +0800">
+        <title lang="zh">山河同在(45)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208215800 +0800" stop="20261208225500 +0800">
+        <title lang="zh">山河同在(46)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208225500 +0800" stop="20261208234800 +0800">
+        <title lang="zh">山河同在(47)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261208234800 +0800" stop="20261209003800 +0800">
+        <title lang="zh">山河同在(48)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261209003800 +0800" stop="20261209014000 +0800">
+        <title lang="zh">山河同在(49)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261209014000 +0800" stop="20261209023000 +0800">
+        <title lang="zh">山河同在(50)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261209023000 +0800" stop="20261209025600 +0800">
+        <title lang="zh">广东新闻联播</title>
+    </programme>
+    <programme channel="广东卫视" start="20261209025600 +0800" stop="20261209030000 +0800">
+        <title lang="zh">天气预报</title>
+    </programme>
+    <programme channel="广东卫视" start="20261209030000 +0800" stop="20261209033500 +0800">
+        <title lang="zh">转播中央台新闻联播</title>
+    </programme>
+    <programme channel="广东卫视" start="20261209033500 +0800" stop="20261209042600 +0800">
+        <title lang="zh">交锋(11)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261209042600 +0800" stop="20261209052000 +0800">
+        <title lang="zh">交锋(12)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261209052000 +0800" stop="20261209054400 +0800">
+        <title lang="zh">晚间新闻</title>
+    </programme>
+    <programme channel="广东卫视" start="20261209054400 +0800" stop="20261209062900 +0800">
+        <title lang="zh">无间(35)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261209062900 +0800" stop="20261209071600 +0800">
+        <title lang="zh">无间(36)</title>
+    </programme>
+    <programme channel="广东卫视" start="20261209071600 +0800" stop="20261209074700 +0800">
+        <title lang="zh">正义之战</title>
+    </programme>
+    <programme channel="广东卫视" start="20261209074700 +0800" stop="20261209081800 +0800">
+        <title lang="zh">南粤4K画卷</title>
     </programme>
     <channel id="北京卫视">
         <display-name lang="zh">北京卫视</display-name>
@@ -3900,8 +3996,59 @@
     <channel id="大湾区卫视">
         <display-name lang="zh">大湾区卫视</display-name>
     </channel>
-    <programme channel="大湾区卫视" start="20261208080000 +0800" stop="20261209075900 +0800">
-        <title lang="zh"></title>
+    <programme channel="大湾区卫视" start="20261208075000 +0800" stop="20261208083000 +0800">
+        <title lang="zh">纪录/在路上</title>
+    </programme>
+    <programme channel="大湾区卫视" start="20261208083000 +0800" stop="20261208092300 +0800">
+        <title lang="zh">湾区文化坊</title>
+    </programme>
+    <programme channel="大湾区卫视" start="20261208092300 +0800" stop="20261208100000 +0800">
+        <title lang="zh">我爱返寻味</title>
+    </programme>
+    <programme channel="大湾区卫视" start="20261208100000 +0800" stop="20261208105500 +0800">
+        <title lang="zh">湾区最新闻</title>
+    </programme>
+    <programme channel="大湾区卫视" start="20261208105500 +0800" stop="20261208140500 +0800">
+        <title lang="zh">72家房客</title>
+    </programme>
+    <programme channel="大湾区卫视" start="20261208140500 +0800" stop="20261208143000 +0800">
+        <title lang="zh">我爱返寻味</title>
+    </programme>
+    <programme channel="大湾区卫视" start="20261208143000 +0800" stop="20261208152300 +0800">
+        <title lang="zh">湾区文化坊</title>
+    </programme>
+    <programme channel="大湾区卫视" start="20261208152300 +0800" stop="20261208161200 +0800">
+        <title lang="zh">城事特搜(重播)</title>
+    </programme>
+    <programme channel="大湾区卫视" start="20261208161200 +0800" stop="20261208172500 +0800">
+        <title lang="zh">短剧连环炮:72家房客</title>
+    </programme>
+    <programme channel="大湾区卫视" start="20261208172500 +0800" stop="20261208183500 +0800">
+        <title lang="zh">每日运动派</title>
+    </programme>
+    <programme channel="大湾区卫视" start="20261208183500 +0800" stop="20261208224000 +0800">
+        <title lang="zh">短剧连环炮:72家房客</title>
+    </programme>
+    <programme channel="大湾区卫视" start="20261208224000 +0800" stop="20261208232500 +0800">
+        <title lang="zh">养生节目</title>
+    </programme>
+    <programme channel="大湾区卫视" start="20261208232500 +0800" stop="20261209023000 +0800">
+        <title lang="zh">短剧连环炮:72家房客</title>
+    </programme>
+    <programme channel="大湾区卫视" start="20261209023000 +0800" stop="20261209024000 +0800">
+        <title lang="zh">笑口组</title>
+    </programme>
+    <programme channel="大湾区卫视" start="20261209024000 +0800" stop="20261209033000 +0800">
+        <title lang="zh">城事特搜</title>
+    </programme>
+    <programme channel="大湾区卫视" start="20261209033000 +0800" stop="20261209040000 +0800">
+        <title lang="zh">我爱返寻味</title>
+    </programme>
+    <programme channel="大湾区卫视" start="20261209040000 +0800" stop="20261209050000 +0800">
+        <title lang="zh">湾区最新闻</title>
+    </programme>
+    <programme channel="大湾区卫视" start="20261209050000 +0800" stop="20261209083000 +0800">
+        <title lang="zh">72家房客</title>
     </programme>
     <channel id="湖北卫视">
         <display-name lang="zh">湖北卫视</display-name>
@@ -11478,50 +11625,77 @@
     <channel id="嘉佳卡通">
         <display-name lang="zh">嘉佳卡通</display-name>
     </channel>
-    <programme channel="嘉佳卡通" start="20261208080000 +0800" stop="20261208140000 +0800">
+    <programme channel="嘉佳卡通" start="20261208080000 +0800" stop="20261208113800 +0800">
+        <title lang="zh">超级飞侠二十</title>
+    </programme>
+    <programme channel="嘉佳卡通" start="20261208113800 +0800" stop="20261208135900 +0800">
+        <title lang="zh">超级飞侠十九</title>
+    </programme>
+    <programme channel="嘉佳卡通" start="20261208135900 +0800" stop="20261208144900 +0800">
+        <title lang="zh">爆笑虫子在中国-七彩乐园篇</title>
+    </programme>
+    <programme channel="嘉佳卡通" start="20261208144900 +0800" stop="20261208160800 +0800">
+        <title lang="zh">爆笑虫子在中国-虫虫派对篇</title>
+    </programme>
+    <programme channel="嘉佳卡通" start="20261208160800 +0800" stop="20261208191300 +0800">
         <title lang="zh">猪猪侠之竞速小英雄八</title>
     </programme>
-    <programme channel="嘉佳卡通" start="20261208140000 +0800" stop="20261208161000 +0800">
-        <title lang="zh">猪猪侠之竞速小英雄四</title>
-    </programme>
-    <programme channel="嘉佳卡通" start="20261208161000 +0800" stop="20261208164500 +0800">
-        <title lang="zh">海底小纵队中国之旅一</title>
-    </programme>
-    <programme channel="嘉佳卡通" start="20261208164500 +0800" stop="20261208190000 +0800">
-        <title lang="zh">海底小纵队中国之旅二</title>
-    </programme>
-    <programme channel="嘉佳卡通" start="20261208190000 +0800" stop="20261208192500 +0800">
+    <programme channel="嘉佳卡通" start="20261208191300 +0800" stop="20261208200100 +0800">
         <title lang="zh">薇薇猫的日常</title>
     </programme>
-    <programme channel="嘉佳卡通" start="20261208192500 +0800" stop="20261208221500 +0800">
-        <title lang="zh">奶龙与小七大战暴暴龙</title>
+    <programme channel="嘉佳卡通" start="20261208200100 +0800" stop="20261208205600 +0800">
+        <title lang="zh">薇薇猫日常之博物馆篇</title>
     </programme>
-    <programme channel="嘉佳卡通" start="20261208221500 +0800" stop="20261209001000 +0800">
-        <title lang="zh">喜羊羊与灰太狼之羊村守护者之十奇侠大营救</title>
+    <programme channel="嘉佳卡通" start="20261208205600 +0800" stop="20261208213900 +0800">
+        <title lang="zh">薇薇猫的日常第二季</title>
     </programme>
-    <programme channel="嘉佳卡通" start="20261209001000 +0800" stop="20261209003000 +0800">
-        <title lang="zh">奶龙搞怪大作战</title>
+    <programme channel="嘉佳卡通" start="20261208213900 +0800" stop="20261208221000 +0800">
+        <title lang="zh">薇薇猫的日常</title>
     </programme>
-    <programme channel="嘉佳卡通" start="20261209003000 +0800" stop="20261209005500 +0800">
+    <programme channel="嘉佳卡通" start="20261208221000 +0800" stop="20261208230200 +0800">
+        <title lang="zh">奶龙与小七之大战暴暴龙</title>
+    </programme>
+    <programme channel="嘉佳卡通" start="20261208230200 +0800" stop="20261209000800 +0800">
+        <title lang="zh">爆笑虫子在中国(上)</title>
+    </programme>
+    <programme channel="嘉佳卡通" start="20261209000800 +0800" stop="20261209004200 +0800">
+        <title lang="zh">奶龙之奇妙冒险</title>
+    </programme>
+    <programme channel="嘉佳卡通" start="20261209004200 +0800" stop="20261209010500 +0800">
         <title lang="zh">萌鸡小队七</title>
     </programme>
-    <programme channel="嘉佳卡通" start="20261209005500 +0800" stop="20261209025500 +0800">
-        <title lang="zh">奶龙搞怪大作战</title>
+    <programme channel="嘉佳卡通" start="20261209010500 +0800" stop="20261209012900 +0800">
+        <title lang="zh">猪猪侠之竞速小英雄十一</title>
     </programme>
-    <programme channel="嘉佳卡通" start="20261209025500 +0800" stop="20261209033500 +0800">
-        <title lang="zh">奶龙搞怪大作战二</title>
+    <programme channel="嘉佳卡通" start="20261209012900 +0800" stop="20261209021600 +0800">
+        <title lang="zh">奶龙之奇妙冒险</title>
     </programme>
-    <programme channel="嘉佳卡通" start="20261209033500 +0800" stop="20261209043500 +0800">
-        <title lang="zh">爆笑虫子在中国上</title>
+    <programme channel="嘉佳卡通" start="20261209021600 +0800" stop="20261209033600 +0800">
+        <title lang="zh">飞狗莫柯之家有小短腿一</title>
     </programme>
-    <programme channel="嘉佳卡通" start="20261209043500 +0800" stop="20261209050700 +0800">
-        <title lang="zh">点点识字第一季</title>
+    <programme channel="嘉佳卡通" start="20261209033600 +0800" stop="20261209034800 +0800">
+        <title lang="zh">机神战队</title>
     </programme>
-    <programme channel="嘉佳卡通" start="20261209050700 +0800" stop="20261209061000 +0800">
-        <title lang="zh">喜羊羊与灰太狼之嘻哈闯世界三奇幻天空岛</title>
+    <programme channel="嘉佳卡通" start="20261209034800 +0800" stop="20261209043400 +0800">
+        <title lang="zh">爆笑虫子在中国-虫虫派对篇</title>
     </programme>
-    <programme channel="嘉佳卡通" start="20261209061000 +0800" stop="20261209080000 +0800">
+    <programme channel="嘉佳卡通" start="20261209043400 +0800" stop="20261209050000 +0800">
+        <title lang="zh">嗨！嘟嘟(三)</title>
+    </programme>
+    <programme channel="嘉佳卡通" start="20261209050000 +0800" stop="20261209051300 +0800">
         <title lang="zh">喜羊羊与灰太狼之筐出胜利</title>
+    </programme>
+    <programme channel="嘉佳卡通" start="20261209051300 +0800" stop="20261209051600 +0800">
+        <title lang="zh">嗨！小喇叭-校园运动会</title>
+    </programme>
+    <programme channel="嘉佳卡通" start="20261209051600 +0800" stop="20261209051900 +0800">
+        <title lang="zh">嗨！小喇叭-《冰雪女王》舞台剧</title>
+    </programme>
+    <programme channel="嘉佳卡通" start="20261209051900 +0800" stop="20261209065100 +0800">
+        <title lang="zh">喜羊羊与灰太狼之筐出胜利</title>
+    </programme>
+    <programme channel="嘉佳卡通" start="20261209065100 +0800" stop="20261209080000 +0800">
+        <title lang="zh">喜羊羊与灰太狼之羊村守护者十二</title>
     </programme>
     <channel id="经典动画大集合">
         <display-name lang="zh">经典动画大集合</display-name>
