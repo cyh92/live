@@ -121,6 +121,34 @@ webview://https://yangshipin.cn/tv/home?pid=600099655
 webview://https://yangshipin.cn/tv/home?pid=600099658
 #EXTINF:-1 group-title="『央卫视频』",怀旧剧场
 webview://https://yangshipin.cn/tv/home?pid=600099620
+#EXTINF:-1 group-title="『央卫视频』",CCTV发现之旅
+http://192.151.150.154/live/fxzl.m3u8
+#EXTINF:-1 group-title="『央卫视频』",CCTV发现之旅
+http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
+#EXTINF:-1 group-title="『央卫视频』",CCTV发现之旅
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fxzl
+#EXTINF:-1 group-title="『央卫视频』",CCTV央视台球
+http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
+#EXTINF:-1 group-title="『央卫视频』",CCTV央视台球
+http://198.204.228.26/live/ystq.m3u8
+#EXTINF:-1 group-title="『央卫视频』",CCTV世界地理
+http://111.61.236.247:9081/hls/62/index.m3u8
+#EXTINF:-1 group-title="『央卫视频』",CCTV怀旧剧场
+http://111.61.236.247:9081/hls/67/index.m3u8
+#EXTINF:-1 group-title="『央卫视频』",CCTV怀旧剧场
+http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
+#EXTINF:-1 group-title="『央卫视频』",CCTV怀旧剧场
+http://192.151.150.154/live/hjjc.m3u8
+#EXTINF:-1 group-title="『央卫视频』",重温经典
+http://192.151.150.154/live/cwjd.m3u8
+#EXTINF:-1 group-title="『央卫视频』",CCTV风云音乐
+http://173.208.212.130:8181/720p/fyyy.m3u8
+#EXTINF:-1 group-title="『央卫视频』",CCTV央视文化精品
+http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
+#EXTINF:-1 group-title="『央卫视频』",CCTV风云剧场
+http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
+#EXTINF:-1 group-title="『央卫视频』",CCTV风云剧场
+http://192.151.150.154/live/fyjc.m3u8
 #EXTINF:-1 group-title="『央卫视频』",CHC动作电影
 https://t.freetv.fun/live/chcdong-zuo-dian-ying.m3u8
 #EXTINF:-1 group-title="『央卫视频』",CHC家庭影院
@@ -483,22 +511,8 @@ https://idclive.hljtv.com:4430/live/hljws_own.m3u8
 https://srs.iyb983.cn/video/CYS/index.m3u8
 #EXTINF:-1 group-title="『卫视官网』",香港卫视
 webview://https://www.hkstv.tv/live
-#EXTINF:-1 group-title="4K🌟频道",东方卫视4K
-js://https://cyh92.github.io/live/spider/js/hnyx.js?id=dfws4K&dur=10.0066&offset=175802900
-#EXTINF:-1 group-title="4K🌟频道",广东卫视4K
-js://https://cyh92.github.io/live/spider/js/hnyx.js?id=gdws4K&dur=10.001&offset=175896974
-#EXTINF:-1 group-title="4K🌟频道",湖南卫视4K
-js://https://cyh92.github.io/live/spider/js/hnyx.js?id=hnws4K&dur=10.0066&offset=175789332
-#EXTINF:-1 group-title="4K🌟频道",江苏卫视4K
-js://https://cyh92.github.io/live/spider/js/hnyx.js?id=jsws4K&dur=10.025&offset=175470420
-#EXTINF:-1 group-title="4K🌟频道",四川卫视4K
-js://https://cyh92.github.io/live/spider/js/hnyx.js?id=scws4K&dur=10.032&offset=175363868
-#EXTINF:-1 group-title="4K🌟频道",山东卫视4K
-js://https://cyh92.github.io/live/spider/js/hnyx.js?id=sdws4K&dur=10.0105&offset=175728436
 #EXTINF:-1 group-title="4K🌟频道",深圳卫视4K
 js://https://cyh92.github.io/live/spider/js/hnyx.js?id=szws4K&dur=10.005&offset=175081932
-#EXTINF:-1 group-title="4K🌟频道",浙江卫视4K
-js://https://cyh92.github.io/live/spider/js/hnyx.js?id=zjws4K&dur=10.0105&offset=175728140
 #EXTINF:-1 group-title="4K🌟频道",深圳卫视4K
 webview://https://www.sztv.com.cn/pindao/index.html?liveId=R77mK1v
 #EXTINF:-1 group-title="4K🌟频道",东方卫视4K
@@ -509,6 +523,28 @@ http://8.138.7.223/tv/jsws4k.php
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 group-title="4K🌟频道",河北4K
 https://event.pull.hebtv.com:443/live/live101.m3u8
+#EXTINF:-1 group-title="4K🌟频道",广东卫视4K
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8
+#EXTINF:-1 group-title="4K🌟频道",广东卫视4K
+http://go.kdsvip.top/ysp/gdws
+#EXTINF:-1 group-title="4K🌟频道",广东卫视4K
+http://192.151.150.154/live/gdwshd.m3u8
+#EXTINF:-1 group-title="4K🌟频道",深圳卫视4K
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
+#EXTINF:-1 group-title="4K🌟频道",浙江卫视4K
+http://go.kdsvip.top/ysp/zjws
+#EXTINF:-1 group-title="4K🌟频道",东方卫视4K
+http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+#EXTINF:-1 group-title="4K🌟频道",东方卫视4K
+https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+#EXTINF:-1 group-title="4K🌟频道",东方卫视4K
+http://45.192.97.170:8880/play/10115.m3u8
+#EXTINF:-1 group-title="4K🌟频道",湖南卫视4K
+http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 group-title="4K🌟频道",湖南卫视4K
+http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 group-title="4K🌟频道",湖南卫视4K
+https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
 #EXTINF:-1 group-title="少儿✯频道",卡酷少儿
 http://123.207.224.130:123/beijing/beijing.php?id=bjkk
 #EXTINF:-1 group-title="少儿✯频道",金鹰卡通
