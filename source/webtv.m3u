@@ -12,7 +12,7 @@ webview://https://yangshipin.cn/tv/home?pid=600001818
 #EXTINF:-1 group-title="『央卫视频』",CCTV-5+
 webview://https://yangshipin.cn/tv/home?pid=600001817
 #EXTINF:-1 group-title="『央卫视频』",CCTV-6
-webview://https://yangshipin.cn/tv/home?pid=600108442
+webview://https://yangshipin.cn/tv/home?pid=600001802
 #EXTINF:-1 group-title="『央卫视频』",CCTV-7
 webview://https://yangshipin.cn/tv/home?pid=600004092
 #EXTINF:-1 group-title="『央卫视频』",CCTV-8
@@ -41,68 +41,54 @@ webview://https://yangshipin.cn/tv/home?pid=600001810
 webview://https://yangshipin.cn/tv/home?pid=600002264
 #EXTINF:-1 group-title="『央卫视频』",CCTV-8K
 webview://https://yangshipin.cn/tv/home?pid=600156816
-#EXTINF:-1 group-title="『央卫视频』",CCTV-4K
-js://https://cyh92.github.io/live/spider/js/hnyx.js?id=CCTV_4K&dur=10.001&offset=162424040
 #EXTINF:-1 group-title="『央卫视频』",北京卫视
 webview://https://yangshipin.cn/tv/home?pid=600002309
-#EXTINF:-1 group-title="『央卫视频』",东方卫视
-webview://https://yangshipin.cn/tv/home?pid=600002483
-#EXTINF:-1 group-title="『央卫视频』",重庆卫视
-webview://https://yangshipin.cn/tv/home?pid=600002531
-#EXTINF:-1 group-title="『央卫视频』",湖南卫视
-webview://https://yangshipin.cn/tv/home?pid=600002475
-#EXTINF:-1 group-title="『央卫视频』",黑龙江卫视
-webview://https://yangshipin.cn/tv/home?pid=600002498
-#EXTINF:-1 group-title="『央卫视频』",浙江卫视
-webview://https://yangshipin.cn/tv/home?pid=600002520
-#EXTINF:-1 group-title="『央卫视频』",四川卫视
-webview://https://yangshipin.cn/tv/home?pid=600002516
-#EXTINF:-1 group-title="『央卫视频』",深圳卫视
-webview://https://yangshipin.cn/tv/home?pid=600002481
-#EXTINF:-1 group-title="『央卫视频』",东南卫视
-webview://https://yangshipin.cn/tv/home?pid=600002484
-#EXTINF:-1 group-title="『央卫视频』",湖北卫视
-webview://https://yangshipin.cn/tv/home?pid=600002508
-#EXTINF:-1 group-title="『央卫视频』",海南卫视
-webview://https://yangshipin.cn/tv/home?pid=600002506
-#EXTINF:-1 group-title="『央卫视频』",内蒙古卫视
-webview://https://yangshipin.cn/tv/home?pid=600190401
-#EXTINF:-1 group-title="『央卫视频』",山东卫视
-webview://https://yangshipin.cn/tv/home?pid=600002513
 #EXTINF:-1 group-title="『央卫视频』",江苏卫视
 webview://https://yangshipin.cn/tv/home?pid=600002521
-#EXTINF:-1 group-title="『央卫视频』",天津卫视
-webview://https://yangshipin.cn/tv/home?pid=600152137
-#EXTINF:-1 group-title="『央卫视频』",河北卫视
-webview://https://yangshipin.cn/tv/home?pid=600002493
-#EXTINF:-1 group-title="『央卫视频』",山西卫视
-webview://https://yangshipin.cn/tv/home?pid=600190407
-#EXTINF:-1 group-title="『央卫视频』",辽宁卫视
-webview://https://yangshipin.cn/tv/home?pid=600002505
-#EXTINF:-1 group-title="『央卫视频』",吉林卫视
-webview://https://yangshipin.cn/tv/home?pid=600190405
-#EXTINF:-1 group-title="『央卫视频』",安徽卫视
-webview://https://yangshipin.cn/tv/home?pid=600002532
-#EXTINF:-1 group-title="『央卫视频』",江西卫视
-webview://https://yangshipin.cn/tv/home?pid=600002503
-#EXTINF:-1 group-title="『央卫视频』",河南卫视
-webview://https://yangshipin.cn/tv/home?pid=600002525
+#EXTINF:-1 group-title="『央卫视频』",东方卫视
+webview://https://yangshipin.cn/tv/home?pid=600002483
+#EXTINF:-1 group-title="『央卫视频』",浙江卫视
+webview://https://yangshipin.cn/tv/home?pid=600002520
+#EXTINF:-1 group-title="『央卫视频』",湖南卫视
+webview://https://yangshipin.cn/tv/home?pid=600002475
+#EXTINF:-1 group-title="『央卫视频』",湖北卫视
+webview://https://yangshipin.cn/tv/home?pid=600002508
 #EXTINF:-1 group-title="『央卫视频』",广东卫视
 webview://https://yangshipin.cn/tv/home?pid=600002485
 #EXTINF:-1 group-title="『央卫视频』",广西卫视
 webview://https://yangshipin.cn/tv/home?pid=600002509
-#EXTINF:-1 group-title="『央卫视频』",贵州卫视
-webview://https://yangshipin.cn/tv/home?pid=600002490
+#EXTINF:-1 group-title="『央卫视频』",吉林卫视
+webview://https://yangshipin.cn/tv/home?pid=600190405
+#EXTINF:-1 group-title="『央卫视频』",黑龙江卫视
+webview://https://yangshipin.cn/tv/home?pid=600002498
+#EXTINF:-1 group-title="『央卫视频』",海南卫视
+webview://https://yangshipin.cn/tv/home?pid=600002506
+#EXTINF:-1 group-title="『央卫视频』",重庆卫视
+webview://https://yangshipin.cn/tv/home?pid=600002531
+#EXTINF:-1 group-title="『央卫视频』",深圳卫视
+webview://https://yangshipin.cn/tv/home?pid=600002481
+#EXTINF:-1 group-title="『央卫视频』",四川卫视
+webview://https://yangshipin.cn/tv/home?pid=600002516
+#EXTINF:-1 group-title="『央卫视频』",河南卫视
+webview://https://yangshipin.cn/tv/home?pid=600002525
+#EXTINF:-1 group-title="『央卫视频』",东南卫视
+webview://https://yangshipin.cn/tv/home?pid=600002484
 #EXTINF:-1 group-title="『央卫视频』",云南卫视
 webview://https://yangshipin.cn/tv/home?pid=600190402
-#EXTINF:-1 group-title="『央卫视频』",西藏卫视
-webview://https://yangshipin.cn/tv/home?pid=600190403
-#EXTINF:-1 group-title="『央卫视频』",陕西卫视
-webview://https://yangshipin.cn/tv/home?pid=600190400
-#EXTINF:-1 group-title="『央卫视频』",青海卫视
-webview://https://yangshipin.cn/tv/home?pid=600190406
-#EXTINF:-1 group-title="『央卫视频』",宁夏卫视
-webview://https://yangshipin.cn/tv/home?pid=600190737
+#EXTINF:-1 group-title="『央卫视频』",贵州卫视
+webview://https://yangshipin.cn/tv/home?pid=600002490
+#EXTINF:-1 group-title="『央卫视频』",江西卫视
+webview://https://yangshipin.cn/tv/home?pid=600002503
+#EXTINF:-1 group-title="『央卫视频』",辽宁卫视
+webview://https://yangshipin.cn/tv/home?pid=600002505
+#EXTINF:-1 group-title="『央卫视频』",安徽卫视
+webview://https://yangshipin.cn/tv/home?pid=600002532
+#EXTINF:-1 group-title="『央卫视频』",河北卫视
+webview://https://yangshipin.cn/tv/home?pid=600002493
+#EXTINF:-1 group-title="『央卫视频』",山东卫视
+webview://https://yangshipin.cn/tv/home?pid=600002513
+#EXTINF:-1 group-title="『央卫视频』",天津卫视
+webview://https://yangshipin.cn/tv/home?pid=600152137
 #EXTINF:-1 group-title="『央卫视频』",新疆卫视
 webview://https://yangshipin.cn/tv/home?pid=600152138
 #EXTINF:-1 group-title="『央卫视频』",CETV1
@@ -115,10 +101,10 @@ webview://https://tv.gxtv.cn/channel/channelivePlay_ffa6b6e1b32b4a16a73eb3ef66f8
 webview://https://tv.gxtv.cn/channel/channelivePlay_80d0ffb42c114eaf9663708629ff0a3e.html
 #EXTINF:-1 group-title="『央卫视频』",CETV4
 webview://https://tv.gxtv.cn/channel/channelivePlay_67eace939278435bb4bca90800fb4225.html
-#EXTINF:-1 group-title="『央卫视频』",第一剧场
-webview://https://yangshipin.cn/tv/home?pid=600099655
 #EXTINF:-1 group-title="『央卫视频』",风云剧场
 webview://https://yangshipin.cn/tv/home?pid=600099658
+#EXTINF:-1 group-title="『央卫视频』",第一剧场
+webview://https://yangshipin.cn/tv/home?pid=600099655
 #EXTINF:-1 group-title="『央卫视频』",怀旧剧场
 webview://https://yangshipin.cn/tv/home?pid=600099620
 #EXTINF:-1 group-title="『央卫视频』",CCTV发现之旅
@@ -134,11 +120,11 @@ http://198.204.228.26/live/ystq.m3u8
 #EXTINF:-1 group-title="『央卫视频』",CCTV世界地理
 http://111.61.236.247:9081/hls/62/index.m3u8
 #EXTINF:-1 group-title="『央卫视频』",CCTV怀旧剧场
-http://111.61.236.247:9081/hls/67/index.m3u8
-#EXTINF:-1 group-title="『央卫视频』",CCTV怀旧剧场
 http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
 #EXTINF:-1 group-title="『央卫视频』",CCTV怀旧剧场
 http://192.151.150.154/live/hjjc.m3u8
+#EXTINF:-1 group-title="『央卫视频』",重温经典
+http://8.138.7.223/tv/cwjd.php
 #EXTINF:-1 group-title="『央卫视频』",重温经典
 http://192.151.150.154/live/cwjd.m3u8
 #EXTINF:-1 group-title="『央卫视频』",CCTV风云音乐
@@ -153,30 +139,24 @@ http://192.151.150.154/live/fyjc.m3u8
 https://t.freetv.fun/live/chcdong-zuo-dian-ying.m3u8
 #EXTINF:-1 group-title="『央卫视频』",CHC家庭影院
 https://t.freetv.fun/live/chcjia-ting-ying-yuan.m3u8
-#EXTINF:-1 group-title="『央卫视频』",重温经典
-http://8.138.7.223/tv/cwjd.php
-#EXTINF:-1 group-title="『央卫视频』",重温经典
-js://https://cyh92.github.io/live/spider/js/cwjd.js
-#EXTINF:-1 group-title="『央卫视频』",流金岁月
-http://CCTV.sohu.blog/1905.php?t=1&id=LIVEOYY31H24H48NE
 #EXTINF:-1 group-title="『央视官网』",CCTV1
-webview://https://tv.CCTV.cn/live/cctv1
+webview://https://tv.CCTV.cn/live/cctv1/
 #EXTINF:-1 group-title="『央视官网』",CCTV2
-webview://https://tv.CCTV.cn/live/cctv2
+webview://https://tv.CCTV.cn/live/cctv2/
 #EXTINF:-1 group-title="『央视官网』",CCTV3
-webview://https://tv.CCTV.cn/live/cctv3
+webview://https://tv.CCTV.cn/live/cctv3/
 #EXTINF:-1 group-title="『央视官网』",CCTV4
-webview://https://tv.CCTV.cn/live/cctv4
+webview://https://tv.CCTV.cn/live/cctv4/
 #EXTINF:-1 group-title="『央视官网』",CCTV5
-webview://https://tv.CCTV.cn/live/cctv5
+webview://https://tv.CCTV.cn/live/cctv5/
 #EXTINF:-1 group-title="『央视官网』",CCTV5+
-webview://https://tv.CCTV.cn/live/cctv5plus
+webview://https://tv.CCTV.cn/live/cctv5plus/
 #EXTINF:-1 group-title="『央视官网』",CCTV6
-webview://https://tv.CCTV.cn/live/cctv6
+webview://https://tv.CCTV.cn/live/cctv6/
 #EXTINF:-1 group-title="『央视官网』",CCTV7
-webview://https://tv.CCTV.cn/live/cctv7
+webview://https://tv.CCTV.cn/live/cctv7/
 #EXTINF:-1 group-title="『央视官网』",CCTV8
-webview://https://tv.CCTV.cn/live/cctv8
+webview://https://tv.CCTV.cn/live/cctv8/
 #EXTINF:-1 group-title="『央视官网』",CCTV9
 webview://https://tv.CCTV.cn/live/cctvjilu/
 #EXTINF:-1 group-title="『央视官网』",CCTV10
@@ -282,7 +262,7 @@ video://https://live.fjtv.net/setv/
 #EXTINF:-1 group-title="『卫视官网』",海南卫视
 video://http://tc.hnntv.cn/zb/28666112.shtml
 #EXTINF:-1 group-title="『卫视官网』",内蒙古卫视
-video://https://www.nmtv.cn/liveTv
+video://https://www.nmtv.cn/tv
 #EXTINF:-1 group-title="『卫视官网』",山东教育卫视
 video://https://www.sdetv.com.cn/edu/pc/live/index.html
 #EXTINF:-1 group-title="『卫视官网』",黑龙江卫视
@@ -291,8 +271,6 @@ video://https://www.dbw.cn/zhibodan/zhibo_dan/hljws
 video://https://www.hebtv.com/19/19js/st/xdszb/index.shtml?index=0
 #EXTINF:-1 group-title="『卫视官网』",山西卫视
 video://https://www.sxrtv.com/tv/
-#EXTINF:-1 group-title="『卫视官网』",安徽卫视
-video://https://www.ahtv.cn/folder9000/folder20193?channelIndex=0
 #EXTINF:-1 group-title="『卫视官网』",贵州卫视
 video://https://www.gzstv.com/tv/ch01
 #EXTINF:-1 group-title="『卫视官网』",广东卫视
@@ -300,7 +278,7 @@ video://https://www.gdtv.cn/tvChannelDetail/43
 #EXTINF:-1 group-title="『卫视官网』",陕西卫视
 video://http://www.sxtvs.com/sxtvs_sxws/index.html
 #EXTINF:-1 group-title="『卫视官网』",新疆卫视
-video://https://www.xjtvs.com.cn/column/tv/434
+video://https://www.xjtvs.com.cn/kds/index.shtml?channelId=1796194780222297
 #EXTINF:-1 group-title="『卫视官网』",海峡卫视
 video://https://live.fjtv.net/hxtv/
 #EXTINF:-1 group-title="『卫视官网』",香港卫视
@@ -324,7 +302,7 @@ webview://https://news.hbtv.com.cn/app/tv/431
 #EXTINF:-1 group-title="『卫视官网』",海南卫视
 webview://http://tc.hnntv.cn/zb/28666112.shtml
 #EXTINF:-1 group-title="『卫视官网』",内蒙古卫视
-webview://https://www.nmtv.cn/liveTv
+webview://https://www.nmtv.cn/tv
 #EXTINF:-1 group-title="『卫视官网』",江苏卫视
 webview://https://live.jstv.com/
 #EXTINF:-1 group-title="『卫视官网』",山东卫视
@@ -335,12 +313,12 @@ webview://https://www.hebtv.com/19/19js/st/xdszb/index.shtml?index=0
 webview://https://www.jlntv.cn/tv?id=104
 #EXTINF:-1 group-title="『卫视官网』",山西卫视
 webview://https://www.sxrtv.com/tv/
-#EXTINF:-1 group-title="『卫视官网』",安徽卫视
-webview://https://www.ahtv.cn/folder9000/folder20193?channelIndex=0
 #EXTINF:-1 group-title="『卫视官网』",河南卫视
 webview://https://static.hntv.tv/kds
 #EXTINF:-1 group-title="『卫视官网』",广西卫视
 webview://https://tv.gxtv.cn/channel/channelivePlay_e7a7ab7df9fe11e88bcfe41f13b60c62.html
+#EXTINF:-1 group-title="『卫视官网』",广东卫视
+webview://https://www.gdtv.cn/tvChannelDetail/43
 #EXTINF:-1 group-title="『卫视官网』",贵州卫视
 webview://https://www.gzstv.com/tv/ch01
 #EXTINF:-1 group-title="『卫视官网』",陕西卫视
@@ -349,8 +327,6 @@ webview://http://live.snrtv.com/
 webview://https://www.gstv.com.cn/#tv
 #EXTINF:-1 group-title="『卫视官网』",宁夏卫视
 webview://https://www.nxtv.com.cn/19/19kds/dsp/
-#EXTINF:-1 group-title="『卫视官网』",新疆卫视
-webview://https://www.xjtvs.com.cn/column/tv/434
 #EXTINF:-1 group-title="『卫视官网』",农林卫视
 webview://http://live.snrtv.com/nl
 #EXTINF:-1 group-title="『卫视官网』",海峡卫视
@@ -366,17 +342,19 @@ https://srs.iyb983.cn/video/CYS/index.m3u8
 #EXTINF:-1 group-title="『卫视官网』",香港卫视
 webview://https://www.hkstv.tv/live
 #EXTINF:-1 group-title="4K🌟频道",深圳卫视4K
-js://https://cyh92.github.io/live/spider/js/hnyx.js?id=szws4K&dur=10.005&offset=175081932
-#EXTINF:-1 group-title="4K🌟频道",深圳卫视4K
 webview://https://www.sztv.com.cn/pindao/index.html?liveId=R77mK1v
+#EXTINF:-1 group-title="4K🌟频道",深圳卫视4K
+js://https://cyh92.github.io/live/spider/js/hnyx.js?id=szws4K&dur=10.005&offset=175081932
 #EXTINF:-1 group-title="4K🌟频道",东方卫视4K
 webview://https://live.kankanews.com/huikan?id=1
+#EXTINF:-1 group-title="4K🌟频道",东方卫视4K
+http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+#EXTINF:-1 group-title="4K🌟频道",东方卫视4K
+https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+#EXTINF:-1 group-title="4K🌟频道",东方卫视4K
+http://45.192.97.170:8880/play/10115.m3u8
 #EXTINF:-1 group-title="4K🌟频道",江苏卫视4K
 http://8.138.7.223/tv/jsws4k.php
-#EXTINF:-1 group-title="4K🌟频道",湖南卫视4K
-http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-#EXTINF:-1 group-title="4K🌟频道",河北4K
-https://event.pull.hebtv.com:443/live/live101.m3u8
 #EXTINF:-1 group-title="4K🌟频道",广东卫视4K
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8
 #EXTINF:-1 group-title="4K🌟频道",广东卫视4K
@@ -387,20 +365,8 @@ http://192.151.150.154/live/gdwshd.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
 #EXTINF:-1 group-title="4K🌟频道",浙江卫视4K
 http://go.kdsvip.top/ysp/zjws
-#EXTINF:-1 group-title="4K🌟频道",东方卫视4K
-http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-#EXTINF:-1 group-title="4K🌟频道",东方卫视4K
-https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-#EXTINF:-1 group-title="4K🌟频道",东方卫视4K
-http://45.192.97.170:8880/play/10115.m3u8
-#EXTINF:-1 group-title="4K🌟频道",湖南卫视4K
-http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-#EXTINF:-1 group-title="4K🌟频道",湖南卫视4K
-http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 group-title="4K🌟频道",湖南卫视4K
 https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
-#EXTINF:-1 group-title="少儿✯频道",卡酷少儿
-http://123.207.224.130:123/beijing/beijing.php?id=bjkk
 #EXTINF:-1 group-title="少儿✯频道",金鹰卡通
 webview://https://live.mgtv.com/?channelId=287
 #EXTINF:-1 group-title="少儿✯频道",金鹰卡通
@@ -410,19 +376,15 @@ webview://https://live.kankanews.com/huikan?id=9
 #EXTINF:-1 group-title="少儿✯频道",哈哈炫动
 video://https://live.kankanews.com/huikan?id=9
 #EXTINF:-1 group-title="少儿✯频道",深圳少儿
-webview://https://www.sztv.com.cn/pindao/index.html?liveld=1SIQj6s
+video://https://www.sztv.com.cn/pindao/index.html?liveId=1SIQj6s
 #EXTINF:-1 group-title="少儿✯频道",浙江少儿
 webview://https://www.cztv.com/liveTV/108
 #EXTINF:-1 group-title="少儿✯频道",浙江少儿
 video://https://www.cztv.com/liveTV/108
 #EXTINF:-1 group-title="少儿✯频道",新疆少儿
-video://https://www.xjtvs.com.cn/column/tv/434?channelId=23
-#EXTINF:-1 group-title="少儿✯频道",新疆少儿
-webview://https://www.xjtvs.com.cn/column/tv/434?channelId=23
+video://https://www.xjtvs.com.cn/kds/index.shtml?channelId=1796347244218006
 #EXTINF:-1 group-title="少儿✯频道",优漫卡通
 video://https://live.jstv.com/?channelId=543
-#EXTINF:-1 group-title="少儿✯频道",南京少儿
-https://nklive.nbs.cn/hls/e0981f3f-1a20-4a59-b8d1-17feb83a4610/index.m3u8
 #EXTINF:-1 group-title="少儿✯频道",海南少儿
 webview://https://www.hnntv.cn/live.html?playType=livePlay&channelId=7
 #EXTINF:-1 group-title="少儿✯频道",海南少儿
@@ -435,8 +397,6 @@ video://https://v.iqilu.com/live/sepd/
 video://https://www.dbw.cn/zhibodan/zhibo_dan/hljse
 #EXTINF:-1 group-title="少儿✯频道",黑龙江少儿
 https://idclive.hljtv.com:4430/live/hljse_hd.m3u8
-#EXTINF:-1 group-title="『港✯澳』V",香港卫视
-http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
 #EXTINF:-1 group-title="『港✯澳』V",凤凰中文
 http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
 #EXTINF:-1 group-title="『港✯澳』V",凤凰资讯
@@ -451,14 +411,10 @@ http://167.88.62.43:64008/0.ts
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 #EXTINF:-1 group-title="『港✯澳』V",中天新闻
 http://dev.sugonedu.com:8081/live/999ztxw.m3u8
-#EXTINF:-1 group-title="『港✯澳』V",寰宇新闻
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
 #EXTINF:-1 group-title="『港✯澳』V",华丽翡翠台
 https://cdn3.indevs.in/stream/live/hlt/
 #EXTINF:-1 group-title="『港✯澳』V",天映频道
 https://cdn3.indevs.in/stream/live/typd/
-#EXTINF:-1 group-title="『港✯澳』V",天映经典
-https://cdn3.indevs.in/stream/live/ccm/
 #EXTINF:-1 group-title="『港✯澳』V",龙华电影
 https://8.fast.hidns.vip/163189/lhdy
 #EXTINF:-1 group-title="『港✯澳』V",龙华经典
@@ -543,10 +499,6 @@ http://123.207.224.130:123/henan/henan.php?id=wspd
 http://123.207.224.130:123/henan/henan.php?id=zz1
 #EXTINF:-1 group-title="『河✯南』V",郑州新闻综合
 video://https://static.hntv.tv/total/television/?id=197
-#EXTINF:-1 group-title="『河✯南』V",郑州都市生活
-video://https://4k.zztv.tv/tv/4k-urbanLife
-#EXTINF:-1 group-title="『河✯南』V",郑州教育频道
-http://livezzutv.chinamcache.com/zb02/zb02.m3u8
 #EXTINF:-1 group-title="『河✯南』V",郑州教育频道
 video://http://web.chinamcloud.com/yszh32/wz/zb/index.shtml
 #EXTINF:-1 group-title="『河✯南』V",巩义新闻综合
@@ -563,172 +515,38 @@ http://tvpull.dxhmt.cn:9081/tv/10185-1.m3u8
 http://tvpull.dxhmt.cn:9081/tv/10106-1.m3u8
 #EXTINF:-1 group-title="『河✯南』V",开封新闻综合
 video://https://static.hntv.tv/total/television/?id=198
-#EXTINF:-1 group-title="『河✯南』V",开封新闻综合
-video://https://www.kftv.net.cn/info/944
-#EXTINF:-1 group-title="『河✯南』V",开封新闻综合
-video://https://kaifeng.dxhmt.cn/api/page/shiroVideo?tvId=53507dea8e7f4c3c8a37e0bdf7bd055c
-#EXTINF:-1 group-title="『河✯南』V",开封文化旅游
-video://https://kaifeng.dxhmt.cn/api/page/shiroVideo?tvId=ceffc903779f4f14ad119c4520d87c1d
-#EXTINF:-1 group-title="『河✯南』V",开封文化旅游
-video://https://www.kftv.net.cn/info/943
-#EXTINF:-1 group-title="『河✯南』V",开封文化旅游
-http://tvpull.dxhmt.cn:9081/tv/10200-3.m3u8?zhend
-#EXTINF:-1 group-title="『河✯南』V",开封新闻综合
-http://tvpull.dxhmt.cn:9081/tv/10200-2.m3u8?zhend
-#EXTINF:-1 group-title="『河✯南』V",开封新闻综合
-http://tvpull.dxhmt.cn:9081/tv/10200-2.m3u8
-#EXTINF:-1 group-title="『河✯南』V",开封新闻综合
-http://hen.sohu.blog/hendx.php?id=kfxw
-#EXTINF:-1 group-title="『河✯南』V",开封文化旅游
-http://tvpull.dxhmt.cn:9081/tv/10200-3.m3u8
-#EXTINF:-1 group-title="『河✯南』V",兰考新闻频道
-http://tvpull.dxhmt.cn:9081/tv/10225-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",杞县新闻综合
-http://tvpull.dxhmt.cn:9081/tv/10221-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",祥符电视台
-http://tvpull.dxhmt.cn:9081/tv/10212-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",尉氏新闻频道
-http://tvpull.dxhmt.cn:9081/tv/10223-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",兰考新闻频道
-video://https://www.kftv.net.cn/info/942
-#EXTINF:-1 group-title="『河✯南』V",杞县新闻综合
-video://https://www.kftv.net.cn/info/941
-#EXTINF:-1 group-title="『河✯南』V",尉氏新闻频道
-video://https://www.kftv.net.cn/info/940
-#EXTINF:-1 group-title="『河✯南』V",通许综合频道
-video://https://www.kftv.net.cn/info/939
-#EXTINF:-1 group-title="『河✯南』V",通许综合频道
-http://tvpull.dxhmt.cn:9081/tv/10222-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",通许综合频道
-http://live.dxhmt.cn:9081/tv/10222-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",洛阳新闻综合
-http://hen.sohu.blog/hendx.php?id=lyxw
-#EXTINF:-1 group-title="『河✯南』V",洛阳新闻综合
-video://https://static.hntv.tv/total/television/?id=204
-#EXTINF:-1 group-title="『河✯南』V",洛阳科教频道
-http://cn.sohu.blog/henly.php?id=4
-#EXTINF:-1 group-title="『河✯南』V",洛阳文旅频道
-http://cn.sohu.blog/henly.php?id=5
-#EXTINF:-1 group-title="『河✯南』V",新安综合频道
-http://tvpull.dxhmt.cn:9081/tv/10323-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",新安综合频道
-http://cn.sohu.blog/henly.php?id=12
-#EXTINF:-1 group-title="『河✯南』V",孟津综合频道
-http://tvpull.dxhmt.cn:9081/tv/10322-2.m3u8
-#EXTINF:-1 group-title="『河✯南』V",栾川综合频道
-http://tvpull.dxhmt.cn:9081/tv/10324-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",嵩县综合新闻
-http://tvpull.dxhmt.cn:9081/tv/10325-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",嵩县综合新闻
-http://wshls.live.migucloud.com/live/MZCYG799_C0/playlist.m3u8?zhend
-#EXTINF:-1 group-title="『河✯南』V",汝阳综合频道
-http://tvpull.dxhmt.cn:9081/tv/10326-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",宜阳综合频道
-http://tvpull.dxhmt.cn:9081/tv/10327-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",洛宁电视台
-http://tvpull.dxhmt.cn:9081/tv/10328-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",偃师新闻综合
-http://tvpull.dxhmt.cn:9081/tv/10381-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",偃师新闻
-http://tvpull.dxhmt.cn:9081/tv/10381-1.m3u8?wsSecret=df15530a0abec41b14bca00fc96270d1&wsTime=1654956569
 #EXTINF:-1 group-title="『河✯南』V",平顶山新闻综合
 video://https://static.hntv.tv/total/television/?id=205
 #EXTINF:-1 group-title="『河✯南』V",平顶山新闻综合
 http://live.dxhmt.cn:9080/13781808226/9a468f23270e457d8872da5e630d9e54.m3u8
-#EXTINF:-1 group-title="『河✯南』V",平顶山新闻综合
-http://hen.sohu.blog/hendx.php?id=pdsxw
 #EXTINF:-1 group-title="『河✯南』V",平顶山城市
 http://live.dxhmt.cn:9080/13781808226/9cd43fb472b04787970623e77ae58199.m3u8
 #EXTINF:-1 group-title="『河✯南』V",平顶山公共
 http://live.dxhmt.cn:9080/13781808226/fd44664050dc4e8c8b1157e869721c0e.m3u8
 #EXTINF:-1 group-title="『河✯南』V",平顶山教育
 http://219.150.204.175:81/hls/live1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",宝丰新闻综合
-http://tvpull.dxhmt.cn:9081/tv/10421-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",叶县电视
-http://tvpull.dxhmt.cn:9081/tv/10422-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",鲁山新闻综合
-http://tvpull.dxhmt.cn:9081/tv/10423-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",郏县综合
-http://tvpull.dxhmt.cn:9081/tv/10425-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",舞钢电视台
-http://tvpull.dxhmt.cn:9081/tv/10481-1.m3u8
 #EXTINF:-1 group-title="『河✯南』V",安阳新闻综合
 video://https://static.hntv.tv/total/television/?id=206
-#EXTINF:-1 group-title="『河✯南』V",安阳新闻综合
-http://hen.sohu.blog/hendx.php?id=ayxw
 #EXTINF:-1 group-title="『河✯南』V",安阳新闻综合
 http://zhpull.dxhmt.cn/anyang/7e3b40563af54e2f9f48e2c67c5d9fab/playlist.m3u8
 #EXTINF:-1 group-title="『河✯南』V",安阳文旅频道
 http://zhpull.dxhmt.cn/anyang/24edb37167474b17948c6fbaf09890b8/playlist.m3u8
-#EXTINF:-1 group-title="『河✯南』V",汤阴电视台
-http://tvpull.dxhmt.cn:9081/tv/10523-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",滑县新闻
-http://tvpull.dxhmt.cn:9081/tv/10526-1.m3u8?zhend
-#EXTINF:-1 group-title="『河✯南』V",内黄综合频道
-http://tvpull.dxhmt.cn:9081/tv/10527-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",林州综合频道
-http://tvpull.dxhmt.cn:9081/tv/10581-1.m3u8
 #EXTINF:-1 group-title="『河✯南』V",鹤壁新闻综合
 video://https://static.hntv.tv/total/television/?id=207
-#EXTINF:-1 group-title="『河✯南』V",鹤壁新闻综合
-http://pili-live-hls.hebitv.com/hebi/hbtv.m3u8
-#EXTINF:-1 group-title="『河✯南』V",鹤壁新闻综合
-http://hen.sohu.blog/hendx.php?id=hbxw
-#EXTINF:-1 group-title="『河✯南』V",淇县电视台
-http://tvpull.dxhmt.cn:9081/tv/10622-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",浚县电视台
-http://tvpull.dxhmt.cn:9081/tv/10621-1.m3u8
 #EXTINF:-1 group-title="『河✯南』V",新乡新闻综合
 video://https://static.hntv.tv/total/television/?id=208
-#EXTINF:-1 group-title="『河✯南』V",新乡新闻综合
-http://hen.sohu.blog/hendx.php?id=xxxw
-#EXTINF:-1 group-title="『河✯南』V",新乡公共
-http://hen-zb-dx-1.sohu.blog/rtp/239.16.20.154:11540
-#EXTINF:-1 group-title="『河✯南』V",卫辉综合频道
-http://tvpull.dxhmt.cn:9081/tv/10781-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",辉县新闻综合
-http://tvpull.dxhmt.cn:9081/tv/10782-2.m3u8
-#EXTINF:-1 group-title="『河✯南』V",获嘉综合
-http://tvpull.dxhmt.cn:9081/tv/10724-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",原阳电视台
-http://tvpull.dxhmt.cn:9081/tv/10725-1.m3u8
 #EXTINF:-1 group-title="『河✯南』V",延津电视台
 http://tvpull.dxhmt.cn:9081/tv/10726-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",封丘新闻综合
-http://tvpull.dxhmt.cn:9081/tv/10727-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",长垣综合频道
-http://tvpull.dxhmt.cn:9081/tv/10728-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",新乡县综合
-http://tvpull.dxhmt.cn:9081/tv/10721-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",新乡县综合
-http://hen-zb-dx-1.sohu.blog/rtp/239.16.20.18:10180
 #EXTINF:-1 group-title="『河✯南』V",焦作新闻综合
 video://https://static.hntv.tv/total/television/?id=209
 #EXTINF:-1 group-title="『河✯南』V",焦作新闻综合
 video://http://www.jzrt.com/list-zhpd.html
 #EXTINF:-1 group-title="『河✯南』V",焦作公共
 video://http://www.jzrt.com/list-ggpd.html
-#EXTINF:-1 group-title="『河✯南』V",焦作新闻综合
-video://https://jiaozuo.dxhmt.cn/api/page/goLivePage?liveId=a15a6b9e3e1f435584f903641e85a975
-#EXTINF:-1 group-title="『河✯南』V",焦作公共
-video://https://jiaozuo.dxhmt.cn/api/page/goLivePage?liveId=6a8a51398cf44ad28bb7808afdc94f4d
 #EXTINF:-1 group-title="『河✯南』V",焦作公共
 http://zhpull.dxhmt.cn/jiaozuo/29b65b69130c4ef1a3283cc7b913da05/playlist.m3u8?zhend
-#EXTINF:-1 group-title="『河✯南』V",武陟综合频道
-http://tvpull.dxhmt.cn:9081/tv/10823-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",温县综合频道
-http://tvpull.dxhmt.cn:9081/tv/10825-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",沁阳综合频道
-http://tvpull.dxhmt.cn:9081/tv/10882-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",孟州综合频道
-http://tvpull.dxhmt.cn:9081/tv/10883-1.m3u8
 #EXTINF:-1 group-title="『河✯南』V",濮阳新闻综合
 video://https://static.hntv.tv/total/television/?id=219
-#EXTINF:-1 group-title="『河✯南』V",濮阳新闻综合
-http://hen.sohu.blog/hendx.php?id=pyxw
-#EXTINF:-1 group-title="『河✯南』V",濮阳公共
-http://hen-zb-dx-1.sohu.blog/rtp/239.16.20.184:11840
 #EXTINF:-1 group-title="『河✯南』V",华龙有线
 http://tvpull.dxhmt.cn:9081/tv/10902-1.m3u8
 #EXTINF:-1 group-title="『河✯南』V",许昌新闻综合
@@ -737,82 +555,22 @@ video://https://static.hntv.tv/total/television/?id=220
 video://http://xctv.cn/2359
 #EXTINF:-1 group-title="『河✯南』V",许昌农业科教
 video://http://xctv.cn/3918
-#EXTINF:-1 group-title="『河✯南』V",晴彩许昌
-video://http://xctv.cn/3920
-#EXTINF:-1 group-title="『河✯南』V",许昌综合
-http://live.s23.net:2017/live/xctv1hd.stream_1080p/playlist.m3u8
-#EXTINF:-1 group-title="『河✯南』V",许昌综合
-http://hen.sohu.blog/hendx.php?id=xczh
-#EXTINF:-1 group-title="『河✯南』V",鄢陵新闻综合
-http://tvpull.dxhmt.cn:9081/tv/11024-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",襄城新闻综合
-http://tvpull.dxhmt.cn:9081/tv/11025-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",禹州综合
-http://tvpull.dxhmt.cn:9081/tv/11081-1.m3u8
 #EXTINF:-1 group-title="『河✯南』V",漯河新闻综合
 video://https://static.hntv.tv/total/television/?id=221
-#EXTINF:-1 group-title="『河✯南』V",漯河新闻综合
-http://hen.sohu.blog/hendx.php?id=lhxw
-#EXTINF:-1 group-title="『河✯南』V",舞阳新闻
-http://tvpull.dxhmt.cn:9081/tv/11121-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",临颍综合
-http://tvpull.dxhmt.cn:9081/tv/11122-1.m3u8
 #EXTINF:-1 group-title="『河✯南』V",三门峡新闻综合
 video://https://static.hntv.tv/total/television/?id=222
-#EXTINF:-1 group-title="『河✯南』V",三门峡新闻综合
-http://hen.sohu.blog/hendx.php?id=smxxw
 #EXTINF:-1 group-title="『河✯南』V",陕州综合
 http://tvpull.dxhmt.cn:9081/tv/11203-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",渑池综合
-http://tvpull.dxhmt.cn:9081/tv/11221-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",卢氏综合
-http://tvpull.dxhmt.cn:9081/tv/11224-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",义马综合
-http://tvpull.dxhmt.cn:9081/tv/11281-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",灵宝新闻综合
-http://tvpull.dxhmt.cn:9081/tv/11282-1.m3u8
 #EXTINF:-1 group-title="『河✯南』V",南阳新闻综合
 video://https://static.hntv.tv/total/television/?id=223
-#EXTINF:-1 group-title="『河✯南』V",南阳新闻综合
-http://hen.sohu.blog/hendx.php?id=nyxw
-#EXTINF:-1 group-title="『河✯南』V",南阳科教频道
-http://hen-zb-dx-1.sohu.blog/rtp/239.16.10.164:2000
-#EXTINF:-1 group-title="『河✯南』V",南阳公共频道
-http://hen-zb-dx-1.sohu.blog/rtp/239.16.10.165:2000
-#EXTINF:-1 group-title="『河✯南』V",方城一套
-http://tvpull.dxhmt.cn:9081/tv/11322-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",西峡综合
-http://tvpull.dxhmt.cn:9081/tv/11323-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",镇平新闻综合
-http://tvpull.dxhmt.cn:9081/tv/11324-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",内乡综合
-http://tvpull.dxhmt.cn:9081/tv/11325-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",淅川电视台
-http://tvpull.dxhmt.cn:9081/tv/11326-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",唐河二套
-http://tvpull.dxhmt.cn:9081/tv/11328-1.m3u8
 #EXTINF:-1 group-title="『河✯南』V",新野综合
 http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",邓州新闻
-http://tvpull.dxhmt.cn:9081/tv/11381-1.m3u8
 #EXTINF:-1 group-title="『河✯南』V",商丘新闻综合
 video://https://static.hntv.tv/total/television/?id=224
-#EXTINF:-1 group-title="『河✯南』V",商丘新闻
+#EXTINF:-1 group-title="『河✯南』V",商丘新闻综合
 http://help.lwfz.fun:8800/rtp/239.16.10.153:2000
-#EXTINF:-1 group-title="『河✯南』V",商丘公共
-http://help.lwfz.fun:8800/rtp/239.16.10.168:2000
 #EXTINF:-1 group-title="『河✯南』V",商丘文体
 http://help.lwfz.fun:8800/rtp/239.16.10.169:2000
-#EXTINF:-1 group-title="『河✯南』V",商丘新闻综合
-http://hen.sohu.blog/hendx.php?id=sqxw
-#EXTINF:-1 group-title="『河✯南』V",商丘公共频道
-http://hen-zb-dx-1.sohu.blog/rtp/239.16.10.168:2000
-#EXTINF:-1 group-title="『河✯南』V",商丘文体科教
-http://hen-zb-dx-1.sohu.blog/rtp/239.16.10.169:2000
-#EXTINF:-1 group-title="『河✯南』V",睢县新闻综合
-http://tvpull.dxhmt.cn:9081/tv/11422-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",虞城综合
-http://tvpull.dxhmt.cn:9081/tv/11425-1.m3u8
 #EXTINF:-1 group-title="『河✯南』V",永城综合
 http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8
 #EXTINF:-1 group-title="『河✯南』V",信阳新闻综合
@@ -821,70 +579,16 @@ video://https://static.hntv.tv/total/television/?id=225
 http://rtmp.xytv.cn/live/514f8a62d467.m3u8
 #EXTINF:-1 group-title="『河✯南』V",信阳文旅
 http://rtmp.xytv.cn/live/118cfcf8c6df.m3u8
-#EXTINF:-1 group-title="『河✯南』V",信阳新闻综合
-http://hen.sohu.blog/hendx.php?id=xyxw
-#EXTINF:-1 group-title="『河✯南』V",浉河电视台
-http://rtmp.xytv.cn/live/8b28047c9e6f.m3u8
-#EXTINF:-1 group-title="『河✯南』V",平桥电视台
-http://rtmp.xytv.cn/live/b998c92c650c.m3u8
-#EXTINF:-1 group-title="『河✯南』V",罗山综合
-http://tvpull.dxhmt.cn:9081/tv/11521-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",淮滨综合
-http://tvpull.dxhmt.cn:9081/tv/11527-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",光山综合
-http://tvpull.dxhmt.cn:9081/tv/11522-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",潢川综合
-http://tvpull.dxhmt.cn:9081/tv/11526-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",固始综合
-http://tvpull.dxhmt.cn:9081/tv/11525-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",新县综合
-http://tvpull.dxhmt.cn:9081/tv/11523-1.m3u8
 #EXTINF:-1 group-title="『河✯南』V",周口新闻综合
 video://https://static.hntv.tv/total/television/?id=226
 #EXTINF:-1 group-title="『河✯南』V",周口新闻综合
 http://222.136.190.68:8081/live/6520562530090312540.m3u8
-#EXTINF:-1 group-title="『河✯南』V",周口新闻综合
-http://hen.sohu.blog/hendx.php?id=zkxw
 #EXTINF:-1 group-title="『河✯南』V",周口公共
 http://222.136.190.68:8081/live/8606202505932165833.m3u8
 #EXTINF:-1 group-title="『河✯南』V",周口教育
 http://222.136.190.68:8081/live/2548854934748691151.m3u8
-#EXTINF:-1 group-title="『河✯南』V",扶沟综合频道
-http://tvpull.dxhmt.cn:9081/tv/11621-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",西华综合
-http://tvpull.dxhmt.cn:9081/tv/11622-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",郸城新闻综合
-http://tvpull.dxhmt.cn:9081/tv/11625-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",太康综合
-http://tvpull.dxhmt.cn:9081/tv/11627-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",鹿邑新闻
-http://tvpull.dxhmt.cn:9081/tv/11628-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",沈丘综合
-http://tvpull.dxhmt.cn:9081/tv/11624-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",项城新闻
-http://tvpull.dxhmt.cn:9081/tv/11681-1.m3u8
 #EXTINF:-1 group-title="『河✯南』V",驻马店新闻综合
 video://https://static.hntv.tv/total/television/?id=227
-#EXTINF:-1 group-title="『河✯南』V",驻马店新闻综合
-http://hen.sohu.blog/hendx.php?id=zmdxw
-#EXTINF:-1 group-title="『河✯南』V",驻马店科教频道
-http://hen-zb-dx-1.sohu.blog/rtp/239.16.10.171:2000
-#EXTINF:-1 group-title="『河✯南』V",西平综合
-http://tvpull.dxhmt.cn:9081/tv/11721-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",上蔡综合
-http://tvpull.dxhmt.cn:9081/tv/11722-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",平舆综合
-http://tvpull.dxhmt.cn:9081/tv/11723-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",正阳一套
-http://tvpull.dxhmt.cn:9081/tv/11724-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",确山新闻综合
-http://tvpull.dxhmt.cn:9081/tv/11725-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",泌阳新闻综合
-http://tvpull.dxhmt.cn:9081/tv/11726-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",遂平一套
-http://tvpull.dxhmt.cn:9081/tv/11728-1.m3u8
-#EXTINF:-1 group-title="『河✯南』V",新蔡综合
-http://tvpull.dxhmt.cn:9081/tv/11729-1.m3u8
 #EXTINF:-1 group-title="『河✯南』V",济源电视一套
 video://https://static.hntv.tv/total/television/?id=228
 #EXTINF:-1 group-title="『河✯南』V",济源电视一套
@@ -921,22 +625,6 @@ http://123.207.224.130:123/henan/henan.php?id=zk1
 http://123.207.224.130:123/henan/henan.php?id=zmd1
 #EXTINF:-1 group-title="『河✯南』V",济源新闻综合
 http://123.207.224.130:123/henan/henan.php?id=jy1
-#EXTINF:-1 group-title="『北✯京』V",北京文艺
-webview://https://www.9kds.com/cn/bj.php?ch=2
-#EXTINF:-1 group-title="『北✯京』V",北京影视
-webview://https://www.9kds.com/cn/bj.php?ch=3
-#EXTINF:-1 group-title="『北✯京』V",北京纪实科教
-webview://https://www.9kds.com/cn/bj.php?ch=4
-#EXTINF:-1 group-title="『北✯京』V",北京财经
-webview://https://www.9kds.com/cn/bj.php?ch=5
-#EXTINF:-1 group-title="『北✯京』V",北京新闻
-webview://https://www.9kds.com/cn/bj.php?ch=6
-#EXTINF:-1 group-title="『北✯京』V",北京生活
-webview://https://www.9kds.com/cn/bj.php?ch=7
-#EXTINF:-1 group-title="『北✯京』V",北京体育休闲
-webview://https://www.9kds.com/cn/bj.php?ch=8
-#EXTINF:-1 group-title="『北✯京』V",卡酷少儿
-webview://https://www.9kds.com/cn/bj.php?ch=9
 #EXTINF:-1 group-title="『北✯京』V",顺义综合频道
 http://livebjsy.chinamcache.com/live/zb01.m3u8
 #EXTINF:-1 group-title="『上✯海』V",新闻综合
@@ -949,22 +637,6 @@ video://https://live.kankanews.com/huikan?id=5
 video://https://live.kankanews.com/huikan?id=12
 #EXTINF:-1 group-title="『上✯海』V",都市频道
 video://https://live.kankanews.com/huikan?id=4
-#EXTINF:-1 group-title="『安✯徽』V",安徽卫视
-video://https://www.ahtv.cn/folder9000/folder20193?channelIndex=0
-#EXTINF:-1 group-title="『安✯徽』V",经济生活
-video://https://www.ahtv.cn/folder9000/folder20193?channelIndex=1
-#EXTINF:-1 group-title="『安✯徽』V",综艺体育
-video://https://www.ahtv.cn/folder9000/folder20193?channelIndex=2
-#EXTINF:-1 group-title="『安✯徽』V",影视频道
-video://https://www.ahtv.cn/folder9000/folder20193?channelIndex=3
-#EXTINF:-1 group-title="『安✯徽』V",公共频道
-video://https://www.ahtv.cn/folder9000/folder20193?channelIndex=4
-#EXTINF:-1 group-title="『安✯徽』V",农业科教
-video://https://www.ahtv.cn/folder9000/folder20193?channelIndex=5
-#EXTINF:-1 group-title="『安✯徽』V",安徽国际
-video://https://www.ahtv.cn/folder9000/folder20193?channelIndex=6
-#EXTINF:-1 group-title="『安✯徽』V",安徽移动
-video://https://www.ahtv.cn/folder9000/folder20193?channelIndex=7
 #EXTINF:-1 group-title="『安✯徽』V",合肥新闻
 video://https://app.hfbtc.cn/shows/2/1.html
 #EXTINF:-1 group-title="『安✯徽』V",合肥新闻
@@ -2554,19 +2226,19 @@ http://123.207.224.130:123/neimeng/neimeng.php?id=bt1
 #EXTINF:-1 group-title="『内✯蒙』",伊金霍洛旗综合频道
 http://123.207.224.130:123/neimeng/yijin.php
 #EXTINF:-1 group-title="『新✯疆』V",新疆卫视
-video://https://www.xjtvs.com.cn/column/tv/434
+video://https://www.xjtvs.com.cn/kds/index.shtml?channelId=1796194780222297
 #EXTINF:-1 group-title="『新✯疆』V",新疆维语新闻综合
-video://https://www.xjtvs.com.cn/column/tv/434?channelId=3
+video://https://www.xjtvs.com.cn/kds/index.shtml?channelId=1796198395038215
 #EXTINF:-1 group-title="『新✯疆』V",新疆哈语新闻综合
-video://https://www.xjtvs.com.cn/column/tv/434?channelId=4
-#EXTINF:-1 group-title="『新✯疆』V",新疆汉语娱乐
-video://https://www.xjtvs.com.cn/column/tv/434?channelId=16
-#EXTINF:-1 group-title="『新✯疆』V",新疆汉语新闻
-video://https://www.xjtvs.com.cn/column/tv/434?channelId=17
-#EXTINF:-1 group-title="『新✯疆』V",新疆体育健康
-video://https://www.xjtvs.com.cn/column/tv/434?channelId=21
+video://https://www.xjtvs.com.cn/kds/index.shtml?channelId=1796198598186207
+#EXTINF:-1 group-title="『新✯疆』V",新疆汉语综艺
+video://https://www.xjtvs.com.cn/kds/index.shtml?channelId=1796198758835382
+#EXTINF:-1 group-title="『新✯疆』V",新疆维语影视
+video://https://www.xjtvs.com.cn/kds/index.shtml?channelId=1796346588086230
+#EXTINF:-1 group-title="『新✯疆』V",新疆汉语体育健康
+video://https://www.xjtvs.com.cn/kds/index.shtml?channelId=1796346658871384
 #EXTINF:-1 group-title="『新✯疆』V",新疆少儿频道
-video://https://www.xjtvs.com.cn/column/tv/434?channelId=23
+video://https://www.xjtvs.com.cn/kds/index.shtml?channelId=1796347244218006
 #EXTINF:-1 group-title="『新✯疆』V",伊犁哈萨克
 http://110.153.180.106:55555/out_3/index.m3u8
 #EXTINF:-1 group-title="『新✯疆』V",新疆伊犁哈萨克
