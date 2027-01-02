@@ -5,7 +5,7 @@ CCTV-3,webview://https://yangshipin.cn/tv/home?pid=600001801
 CCTV-4,webview://https://yangshipin.cn/tv/home?pid=600001814
 CCTV-5,webview://https://yangshipin.cn/tv/home?pid=600001818
 CCTV-5+,webview://https://yangshipin.cn/tv/home?pid=600001817
-CCTV-6,webview://https://yangshipin.cn/tv/home?pid=600108442
+CCTV-6,webview://https://yangshipin.cn/tv/home?pid=600001802
 CCTV-7,webview://https://yangshipin.cn/tv/home?pid=600004092
 CCTV-8,webview://https://yangshipin.cn/tv/home?pid=600001803
 CCTV-9,webview://https://yangshipin.cn/tv/home?pid=600004078
@@ -21,38 +21,30 @@ CCTV-17,webview://https://yangshipin.cn/tv/home?pid=600001810
 CCTV-4K,webview://https://yangshipin.cn/tv/home?pid=600002264
 CCTV-8K,webview://https://yangshipin.cn/tv/home?pid=600156816
 
-CCTV-4K,js://https://cyh92.github.io/live/spider/js/hnyx.js?id=CCTV_4K&dur=10.001&offset=162424040
-
 北京卫视,webview://https://yangshipin.cn/tv/home?pid=600002309
-东方卫视,webview://https://yangshipin.cn/tv/home?pid=600002483
-重庆卫视,webview://https://yangshipin.cn/tv/home?pid=600002531
-湖南卫视,webview://https://yangshipin.cn/tv/home?pid=600002475
-黑龙江卫视,webview://https://yangshipin.cn/tv/home?pid=600002498
-浙江卫视,webview://https://yangshipin.cn/tv/home?pid=600002520
-四川卫视,webview://https://yangshipin.cn/tv/home?pid=600002516
-深圳卫视,webview://https://yangshipin.cn/tv/home?pid=600002481
-东南卫视,webview://https://yangshipin.cn/tv/home?pid=600002484
-湖北卫视,webview://https://yangshipin.cn/tv/home?pid=600002508
-海南卫视,webview://https://yangshipin.cn/tv/home?pid=600002506
-内蒙古卫视,webview://https://yangshipin.cn/tv/home?pid=600190401
-山东卫视,webview://https://yangshipin.cn/tv/home?pid=600002513
 江苏卫视,webview://https://yangshipin.cn/tv/home?pid=600002521
-天津卫视,webview://https://yangshipin.cn/tv/home?pid=600152137
-河北卫视,webview://https://yangshipin.cn/tv/home?pid=600002493
-山西卫视,webview://https://yangshipin.cn/tv/home?pid=600190407
-辽宁卫视,webview://https://yangshipin.cn/tv/home?pid=600002505
-吉林卫视,webview://https://yangshipin.cn/tv/home?pid=600190405
-安徽卫视,webview://https://yangshipin.cn/tv/home?pid=600002532
-江西卫视,webview://https://yangshipin.cn/tv/home?pid=600002503
-河南卫视,webview://https://yangshipin.cn/tv/home?pid=600002525
+东方卫视,webview://https://yangshipin.cn/tv/home?pid=600002483
+浙江卫视,webview://https://yangshipin.cn/tv/home?pid=600002520
+湖南卫视,webview://https://yangshipin.cn/tv/home?pid=600002475
+湖北卫视,webview://https://yangshipin.cn/tv/home?pid=600002508
 广东卫视,webview://https://yangshipin.cn/tv/home?pid=600002485
 广西卫视,webview://https://yangshipin.cn/tv/home?pid=600002509
-贵州卫视,webview://https://yangshipin.cn/tv/home?pid=600002490
+吉林卫视,webview://https://yangshipin.cn/tv/home?pid=600190405
+黑龙江卫视,webview://https://yangshipin.cn/tv/home?pid=600002498
+海南卫视,webview://https://yangshipin.cn/tv/home?pid=600002506
+重庆卫视,webview://https://yangshipin.cn/tv/home?pid=600002531
+深圳卫视,webview://https://yangshipin.cn/tv/home?pid=600002481
+四川卫视,webview://https://yangshipin.cn/tv/home?pid=600002516
+河南卫视,webview://https://yangshipin.cn/tv/home?pid=600002525
+东南卫视,webview://https://yangshipin.cn/tv/home?pid=600002484
 云南卫视,webview://https://yangshipin.cn/tv/home?pid=600190402
-西藏卫视,webview://https://yangshipin.cn/tv/home?pid=600190403
-陕西卫视,webview://https://yangshipin.cn/tv/home?pid=600190400
-青海卫视,webview://https://yangshipin.cn/tv/home?pid=600190406
-宁夏卫视,webview://https://yangshipin.cn/tv/home?pid=600190737
+贵州卫视,webview://https://yangshipin.cn/tv/home?pid=600002490
+江西卫视,webview://https://yangshipin.cn/tv/home?pid=600002503
+辽宁卫视,webview://https://yangshipin.cn/tv/home?pid=600002505
+安徽卫视,webview://https://yangshipin.cn/tv/home?pid=600002532
+河北卫视,webview://https://yangshipin.cn/tv/home?pid=600002493
+山东卫视,webview://https://yangshipin.cn/tv/home?pid=600002513
+天津卫视,webview://https://yangshipin.cn/tv/home?pid=600152137
 新疆卫视,webview://https://yangshipin.cn/tv/home?pid=600152138
 
 CETV1,video://https://yangshipin.cn/tv/home?pid=600171827
@@ -61,8 +53,8 @@ CETV1,webview://https://tv.gxtv.cn/channel/channelivePlay_ffa6b6e1b32b4a16a73eb3
 CETV2,webview://https://tv.gxtv.cn/channel/channelivePlay_80d0ffb42c114eaf9663708629ff0a3e.html
 CETV4,webview://https://tv.gxtv.cn/channel/channelivePlay_67eace939278435bb4bca90800fb4225.html
 
-第一剧场,webview://https://yangshipin.cn/tv/home?pid=600099655
 风云剧场,webview://https://yangshipin.cn/tv/home?pid=600099658
+第一剧场,webview://https://yangshipin.cn/tv/home?pid=600099655
 怀旧剧场,webview://https://yangshipin.cn/tv/home?pid=600099620
 CCTV发现之旅,http://192.151.150.154/live/fxzl.m3u8
 CCTV发现之旅,http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
@@ -71,36 +63,31 @@ CCTV央视台球,http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
 CCTV央视台球,http://198.204.228.26/live/ystq.m3u8
 
 CCTV世界地理,http://111.61.236.247:9081/hls/62/index.m3u8
-
-CCTV怀旧剧场,http://111.61.236.247:9081/hls/67/index.m3u8
 CCTV怀旧剧场,http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
 CCTV怀旧剧场,http://192.151.150.154/live/hjjc.m3u8
 
+
+重温经典,http://8.138.7.223/tv/cwjd.php
 重温经典,http://192.151.150.154/live/cwjd.m3u8
 CCTV风云音乐,http://173.208.212.130:8181/720p/fyyy.m3u8
 CCTV央视文化精品,http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
 
 CCTV风云剧场,http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
 CCTV风云剧场,http://192.151.150.154/live/fyjc.m3u8
-
 CHC动作电影,https://t.freetv.fun/live/chcdong-zuo-dian-ying.m3u8
 CHC家庭影院,https://t.freetv.fun/live/chcjia-ting-ying-yuan.m3u8
 
-重温经典,http://8.138.7.223/tv/cwjd.php
-重温经典,js://https://cyh92.github.io/live/spider/js/cwjd.js
-流金岁月,http://CCTV.sohu.blog/1905.php?t=1&id=LIVEOYY31H24H48NE
-
 
 『央视官网』,#genre#
-CCTV1,webview://https://tv.CCTV.cn/live/cctv1
-CCTV2,webview://https://tv.CCTV.cn/live/cctv2
-CCTV3,webview://https://tv.CCTV.cn/live/cctv3
-CCTV4,webview://https://tv.CCTV.cn/live/cctv4
-CCTV5,webview://https://tv.CCTV.cn/live/cctv5
-CCTV5+,webview://https://tv.CCTV.cn/live/cctv5plus
-CCTV6,webview://https://tv.CCTV.cn/live/cctv6
-CCTV7,webview://https://tv.CCTV.cn/live/cctv7
-CCTV8,webview://https://tv.CCTV.cn/live/cctv8
+CCTV1,webview://https://tv.CCTV.cn/live/cctv1/
+CCTV2,webview://https://tv.CCTV.cn/live/cctv2/
+CCTV3,webview://https://tv.CCTV.cn/live/cctv3/
+CCTV4,webview://https://tv.CCTV.cn/live/cctv4/
+CCTV5,webview://https://tv.CCTV.cn/live/cctv5/
+CCTV5+,webview://https://tv.CCTV.cn/live/cctv5plus/
+CCTV6,webview://https://tv.CCTV.cn/live/cctv6/
+CCTV7,webview://https://tv.CCTV.cn/live/cctv7/
+CCTV8,webview://https://tv.CCTV.cn/live/cctv8/
 CCTV9,webview://https://tv.CCTV.cn/live/cctvjilu/
 CCTV10,webview://https://tv.CCTV.cn/live/cctv10
 CCTV11,webview://https://tv.CCTV.cn/live/cctv11
@@ -158,16 +145,15 @@ CCTV17,webview://https://tv.CCTV.cn/live/cctv17
 东南卫视,video://http://www.setv.fjtv.net/live/
 东南卫视,video://https://live.fjtv.net/setv/
 海南卫视,video://http://tc.hnntv.cn/zb/28666112.shtml
-内蒙古卫视,video://https://www.nmtv.cn/liveTv
+内蒙古卫视,video://https://www.nmtv.cn/tv
 山东教育卫视,video://https://www.sdetv.com.cn/edu/pc/live/index.html
 黑龙江卫视,video://https://www.dbw.cn/zhibodan/zhibo_dan/hljws
 河北卫视,video://https://www.hebtv.com/19/19js/st/xdszb/index.shtml?index=0
 山西卫视,video://https://www.sxrtv.com/tv/
-安徽卫视,video://https://www.ahtv.cn/folder9000/folder20193?channelIndex=0
 贵州卫视,video://https://www.gzstv.com/tv/ch01
 广东卫视,video://https://www.gdtv.cn/tvChannelDetail/43
 陕西卫视,video://http://www.sxtvs.com/sxtvs_sxws/index.html
-新疆卫视,video://https://www.xjtvs.com.cn/column/tv/434
+新疆卫视,video://https://www.xjtvs.com.cn/kds/index.shtml?channelId=1796194780222297
 海峡卫视,video://https://live.fjtv.net/hxtv/
 香港卫视,video://https://www.hkstv.tv/live
 兵团卫视,video://https://www.btzx.com.cn/2024new/new_zhibo/index.shtml
@@ -181,20 +167,20 @@ CCTV17,webview://https://tv.CCTV.cn/live/cctv17
 东南卫视,webview://http://www.setv.fjtv.net/live/
 湖北卫视,webview://https://news.hbtv.com.cn/app/tv/431
 海南卫视,webview://http://tc.hnntv.cn/zb/28666112.shtml
-内蒙古卫视,webview://https://www.nmtv.cn/liveTv
+内蒙古卫视,webview://https://www.nmtv.cn/tv
 江苏卫视,webview://https://live.jstv.com/
 山东卫视,webview://https://v.iqilu.com/live/sdtv/index.html
 河北卫视,webview://https://www.hebtv.com/19/19js/st/xdszb/index.shtml?index=0
 吉林卫视,webview://https://www.jlntv.cn/tv?id=104
 山西卫视,webview://https://www.sxrtv.com/tv/
-安徽卫视,webview://https://www.ahtv.cn/folder9000/folder20193?channelIndex=0
 河南卫视,webview://https://static.hntv.tv/kds
 广西卫视,webview://https://tv.gxtv.cn/channel/channelivePlay_e7a7ab7df9fe11e88bcfe41f13b60c62.html
+
+广东卫视,webview://https://www.gdtv.cn/tvChannelDetail/43
 贵州卫视,webview://https://www.gzstv.com/tv/ch01
 陕西卫视,webview://http://live.snrtv.com/
 甘肃卫视,webview://https://www.gstv.com.cn/#tv
 宁夏卫视,webview://https://www.nxtv.com.cn/19/19kds/dsp/
-新疆卫视,webview://https://www.xjtvs.com.cn/column/tv/434
 农林卫视,webview://http://live.snrtv.com/nl
 海峡卫视,webview://https://m.miguvideo.com/m/liveDetail/849119120
 三沙卫视,webview://https://www.hnntv.cn/live.html?playType=livePlay&channelId=5&referPage=home
@@ -205,40 +191,32 @@ CCTV17,webview://https://tv.CCTV.cn/live/cctv17
 香港卫视,webview://https://www.hkstv.tv/live
 
 4K🌟频道,#genre#
+深圳卫视4K,webview://https://www.sztv.com.cn/pindao/index.html?liveId=R77mK1v
 深圳卫视4K,js://https://cyh92.github.io/live/spider/js/hnyx.js?id=szws4K&dur=10.005&offset=175081932
 
-深圳卫视4K,webview://https://www.sztv.com.cn/pindao/index.html?liveId=R77mK1v
 东方卫视4K,webview://https://live.kankanews.com/huikan?id=1
+东方卫视4K,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+东方卫视4K,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+东方卫视4K,http://45.192.97.170:8880/play/10115.m3u8
 江苏卫视4K,http://8.138.7.223/tv/jsws4k.php
-湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-河北4K,https://event.pull.hebtv.com:443/live/live101.m3u8
 
 广东卫视4K,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8
 广东卫视4K,http://go.kdsvip.top/ysp/gdws
 广东卫视4K,http://192.151.150.154/live/gdwshd.m3u8
 深圳卫视4K,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
 浙江卫视4K,http://go.kdsvip.top/ysp/zjws
-东方卫视4K,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-东方卫视4K,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-东方卫视4K,http://45.192.97.170:8880/play/10115.m3u8
-湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 湖南卫视4K,https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
 
 少儿✯频道,#genre#
-卡酷少儿,http://123.207.224.130:123/beijing/beijing.php?id=bjkk
-
 金鹰卡通,webview://https://live.mgtv.com/?channelId=287
 金鹰卡通,webview://https://www.mgtv.com/live-new
 哈哈炫动,webview://https://live.kankanews.com/huikan?id=9
 哈哈炫动,video://https://live.kankanews.com/huikan?id=9
-深圳少儿,webview://https://www.sztv.com.cn/pindao/index.html?liveld=1SIQj6s
+深圳少儿,video://https://www.sztv.com.cn/pindao/index.html?liveId=1SIQj6s
 浙江少儿,webview://https://www.cztv.com/liveTV/108
 浙江少儿,video://https://www.cztv.com/liveTV/108
-新疆少儿,video://https://www.xjtvs.com.cn/column/tv/434?channelId=23
-新疆少儿,webview://https://www.xjtvs.com.cn/column/tv/434?channelId=23
+新疆少儿,video://https://www.xjtvs.com.cn/kds/index.shtml?channelId=1796347244218006
 优漫卡通,video://https://live.jstv.com/?channelId=543
-南京少儿,https://nklive.nbs.cn/hls/e0981f3f-1a20-4a59-b8d1-17feb83a4610/index.m3u8
 海南少儿,webview://https://www.hnntv.cn/live.html?playType=livePlay&channelId=7
 海南少儿,video://https://www.hnntv.cn/live.html?playType=livePlay&channelId=7
 山东少儿,webview://https://v.iqilu.com/live/sepd/
@@ -247,8 +225,6 @@ CCTV17,webview://https://tv.CCTV.cn/live/cctv17
 黑龙江少儿,https://idclive.hljtv.com:4430/live/hljse_hd.m3u8
 
 『港✯澳』V,#genre#
-
-香港卫视,http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
 凤凰中文,http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
 凤凰资讯,http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
 凤凰香港,http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
@@ -257,12 +233,10 @@ CCTV17,webview://https://tv.CCTV.cn/live/cctv17
 中视经典,http://167.88.62.43:64008/0.ts
 中天新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 中天新闻,http://dev.sugonedu.com:8081/live/999ztxw.m3u8
-寰宇新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
 华丽翡翠台,https://cdn3.indevs.in/stream/live/hlt/
 
 天映频道,https://cdn3.indevs.in/stream/live/typd/
 
-天映经典,https://cdn3.indevs.in/stream/live/ccm/
 龙华电影,https://8.fast.hidns.vip/163189/lhdy
 龙华经典,https://8.fast.hidns.vip/163189/lhjd
 龙华偶像,https://8.fast.hidns.vip/163189/lhox
@@ -317,8 +291,6 @@ CCTV17,webview://https://tv.CCTV.cn/live/cctv17
 郑州新闻综合,http://123.207.224.130:123/henan/henan.php?id=zz1
 郑州新闻综合,video://https://static.hntv.tv/total/television/?id=197
 
-郑州都市生活,video://https://4k.zztv.tv/tv/4k-urbanLife
-郑州教育频道,http://livezzutv.chinamcache.com/zb02/zb02.m3u8
 郑州教育频道,video://http://web.chinamcloud.com/yszh32/wz/zb/index.shtml
 
 
@@ -330,202 +302,73 @@ CCTV17,webview://https://tv.CCTV.cn/live/cctv17
 上街电视台,http://tvpull.dxhmt.cn:9081/tv/10106-1.m3u8
 
 开封新闻综合,video://https://static.hntv.tv/total/television/?id=198
-开封新闻综合,video://https://www.kftv.net.cn/info/944
-开封新闻综合,video://https://kaifeng.dxhmt.cn/api/page/shiroVideo?tvId=53507dea8e7f4c3c8a37e0bdf7bd055c
-开封文化旅游,video://https://kaifeng.dxhmt.cn/api/page/shiroVideo?tvId=ceffc903779f4f14ad119c4520d87c1d
-开封文化旅游,video://https://www.kftv.net.cn/info/943
-开封文化旅游,http://tvpull.dxhmt.cn:9081/tv/10200-3.m3u8?zhend
-开封新闻综合,http://tvpull.dxhmt.cn:9081/tv/10200-2.m3u8?zhend
 
-开封新闻综合,http://tvpull.dxhmt.cn:9081/tv/10200-2.m3u8
-开封新闻综合,http://hen.sohu.blog/hendx.php?id=kfxw
-开封文化旅游,http://tvpull.dxhmt.cn:9081/tv/10200-3.m3u8
 
-兰考新闻频道,http://tvpull.dxhmt.cn:9081/tv/10225-1.m3u8
-杞县新闻综合,http://tvpull.dxhmt.cn:9081/tv/10221-1.m3u8
-祥符电视台,http://tvpull.dxhmt.cn:9081/tv/10212-1.m3u8
-尉氏新闻频道,http://tvpull.dxhmt.cn:9081/tv/10223-1.m3u8
-
-兰考新闻频道,video://https://www.kftv.net.cn/info/942
-杞县新闻综合,video://https://www.kftv.net.cn/info/941
-尉氏新闻频道,video://https://www.kftv.net.cn/info/940
-通许综合频道,video://https://www.kftv.net.cn/info/939
-通许综合频道,http://tvpull.dxhmt.cn:9081/tv/10222-1.m3u8
-通许综合频道,http://live.dxhmt.cn:9081/tv/10222-1.m3u8
-
-洛阳新闻综合,http://hen.sohu.blog/hendx.php?id=lyxw
-洛阳新闻综合,video://https://static.hntv.tv/total/television/?id=204
-洛阳科教频道,http://cn.sohu.blog/henly.php?id=4
-洛阳文旅频道,http://cn.sohu.blog/henly.php?id=5
-
-新安综合频道,http://tvpull.dxhmt.cn:9081/tv/10323-1.m3u8
-新安综合频道,http://cn.sohu.blog/henly.php?id=12
-孟津综合频道,http://tvpull.dxhmt.cn:9081/tv/10322-2.m3u8
-栾川综合频道,http://tvpull.dxhmt.cn:9081/tv/10324-1.m3u8
-嵩县综合新闻,http://tvpull.dxhmt.cn:9081/tv/10325-1.m3u8
-嵩县综合新闻,http://wshls.live.migucloud.com/live/MZCYG799_C0/playlist.m3u8?zhend
-汝阳综合频道,http://tvpull.dxhmt.cn:9081/tv/10326-1.m3u8
-宜阳综合频道,http://tvpull.dxhmt.cn:9081/tv/10327-1.m3u8
-洛宁电视台,http://tvpull.dxhmt.cn:9081/tv/10328-1.m3u8
-偃师新闻综合,http://tvpull.dxhmt.cn:9081/tv/10381-1.m3u8
-偃师新闻,http://tvpull.dxhmt.cn:9081/tv/10381-1.m3u8?wsSecret=df15530a0abec41b14bca00fc96270d1&wsTime=1654956569
 
 平顶山新闻综合,video://https://static.hntv.tv/total/television/?id=205
 平顶山新闻综合,http://live.dxhmt.cn:9080/13781808226/9a468f23270e457d8872da5e630d9e54.m3u8
-平顶山新闻综合,http://hen.sohu.blog/hendx.php?id=pdsxw
 平顶山城市,http://live.dxhmt.cn:9080/13781808226/9cd43fb472b04787970623e77ae58199.m3u8
 平顶山公共,http://live.dxhmt.cn:9080/13781808226/fd44664050dc4e8c8b1157e869721c0e.m3u8
 平顶山教育,http://219.150.204.175:81/hls/live1.m3u8
 
-宝丰新闻综合,http://tvpull.dxhmt.cn:9081/tv/10421-1.m3u8
-叶县电视,http://tvpull.dxhmt.cn:9081/tv/10422-1.m3u8
-鲁山新闻综合,http://tvpull.dxhmt.cn:9081/tv/10423-1.m3u8
-郏县综合,http://tvpull.dxhmt.cn:9081/tv/10425-1.m3u8
-舞钢电视台,http://tvpull.dxhmt.cn:9081/tv/10481-1.m3u8
 
 安阳新闻综合,video://https://static.hntv.tv/total/television/?id=206
-安阳新闻综合,http://hen.sohu.blog/hendx.php?id=ayxw
 安阳新闻综合,http://zhpull.dxhmt.cn/anyang/7e3b40563af54e2f9f48e2c67c5d9fab/playlist.m3u8
 安阳文旅频道,http://zhpull.dxhmt.cn/anyang/24edb37167474b17948c6fbaf09890b8/playlist.m3u8
 
-汤阴电视台,http://tvpull.dxhmt.cn:9081/tv/10523-1.m3u8
-滑县新闻,http://tvpull.dxhmt.cn:9081/tv/10526-1.m3u8?zhend
-内黄综合频道,http://tvpull.dxhmt.cn:9081/tv/10527-1.m3u8
-林州综合频道,http://tvpull.dxhmt.cn:9081/tv/10581-1.m3u8
 
 鹤壁新闻综合,video://https://static.hntv.tv/total/television/?id=207
-鹤壁新闻综合,http://pili-live-hls.hebitv.com/hebi/hbtv.m3u8
-鹤壁新闻综合,http://hen.sohu.blog/hendx.php?id=hbxw
-
-淇县电视台,http://tvpull.dxhmt.cn:9081/tv/10622-1.m3u8
-浚县电视台,http://tvpull.dxhmt.cn:9081/tv/10621-1.m3u8
 
 新乡新闻综合,video://https://static.hntv.tv/total/television/?id=208
-新乡新闻综合,http://hen.sohu.blog/hendx.php?id=xxxw
-新乡公共,http://hen-zb-dx-1.sohu.blog/rtp/239.16.20.154:11540
 
-卫辉综合频道,http://tvpull.dxhmt.cn:9081/tv/10781-1.m3u8
-辉县新闻综合,http://tvpull.dxhmt.cn:9081/tv/10782-2.m3u8
-获嘉综合,http://tvpull.dxhmt.cn:9081/tv/10724-1.m3u8
-原阳电视台,http://tvpull.dxhmt.cn:9081/tv/10725-1.m3u8
 延津电视台,http://tvpull.dxhmt.cn:9081/tv/10726-1.m3u8
-封丘新闻综合,http://tvpull.dxhmt.cn:9081/tv/10727-1.m3u8
-长垣综合频道,http://tvpull.dxhmt.cn:9081/tv/10728-1.m3u8
-新乡县综合,http://tvpull.dxhmt.cn:9081/tv/10721-1.m3u8
-新乡县综合,http://hen-zb-dx-1.sohu.blog/rtp/239.16.20.18:10180
 
 焦作新闻综合,video://https://static.hntv.tv/total/television/?id=209
 焦作新闻综合,video://http://www.jzrt.com/list-zhpd.html
 焦作公共,video://http://www.jzrt.com/list-ggpd.html
-焦作新闻综合,video://https://jiaozuo.dxhmt.cn/api/page/goLivePage?liveId=a15a6b9e3e1f435584f903641e85a975
-焦作公共,video://https://jiaozuo.dxhmt.cn/api/page/goLivePage?liveId=6a8a51398cf44ad28bb7808afdc94f4d
 
 焦作公共,http://zhpull.dxhmt.cn/jiaozuo/29b65b69130c4ef1a3283cc7b913da05/playlist.m3u8?zhend
 
-武陟综合频道,http://tvpull.dxhmt.cn:9081/tv/10823-1.m3u8
-温县综合频道,http://tvpull.dxhmt.cn:9081/tv/10825-1.m3u8
-沁阳综合频道,http://tvpull.dxhmt.cn:9081/tv/10882-1.m3u8
-孟州综合频道,http://tvpull.dxhmt.cn:9081/tv/10883-1.m3u8
 
 濮阳新闻综合,video://https://static.hntv.tv/total/television/?id=219
-濮阳新闻综合,http://hen.sohu.blog/hendx.php?id=pyxw
-濮阳公共,http://hen-zb-dx-1.sohu.blog/rtp/239.16.20.184:11840
 华龙有线,http://tvpull.dxhmt.cn:9081/tv/10902-1.m3u8
 
 
 许昌新闻综合,video://https://static.hntv.tv/total/television/?id=220
 许昌新闻综合,video://http://xctv.cn/2359
 许昌农业科教,video://http://xctv.cn/3918
-晴彩许昌,video://http://xctv.cn/3920
-许昌综合,http://live.s23.net:2017/live/xctv1hd.stream_1080p/playlist.m3u8
-许昌综合,http://hen.sohu.blog/hendx.php?id=xczh
-
-鄢陵新闻综合,http://tvpull.dxhmt.cn:9081/tv/11024-1.m3u8
-襄城新闻综合,http://tvpull.dxhmt.cn:9081/tv/11025-1.m3u8
-禹州综合,http://tvpull.dxhmt.cn:9081/tv/11081-1.m3u8
 
 漯河新闻综合,video://https://static.hntv.tv/total/television/?id=221
-漯河新闻综合,http://hen.sohu.blog/hendx.php?id=lhxw
 
-舞阳新闻,http://tvpull.dxhmt.cn:9081/tv/11121-1.m3u8
-临颍综合,http://tvpull.dxhmt.cn:9081/tv/11122-1.m3u8
 
 三门峡新闻综合,video://https://static.hntv.tv/total/television/?id=222
-三门峡新闻综合,http://hen.sohu.blog/hendx.php?id=smxxw
 
 陕州综合,http://tvpull.dxhmt.cn:9081/tv/11203-1.m3u8
-渑池综合,http://tvpull.dxhmt.cn:9081/tv/11221-1.m3u8
-卢氏综合,http://tvpull.dxhmt.cn:9081/tv/11224-1.m3u8
-义马综合,http://tvpull.dxhmt.cn:9081/tv/11281-1.m3u8
-灵宝新闻综合,http://tvpull.dxhmt.cn:9081/tv/11282-1.m3u8
 
 南阳新闻综合,video://https://static.hntv.tv/total/television/?id=223
-南阳新闻综合,http://hen.sohu.blog/hendx.php?id=nyxw
-南阳科教频道,http://hen-zb-dx-1.sohu.blog/rtp/239.16.10.164:2000
-南阳公共频道,http://hen-zb-dx-1.sohu.blog/rtp/239.16.10.165:2000
 
-方城一套,http://tvpull.dxhmt.cn:9081/tv/11322-1.m3u8
-西峡综合,http://tvpull.dxhmt.cn:9081/tv/11323-1.m3u8
-镇平新闻综合,http://tvpull.dxhmt.cn:9081/tv/11324-1.m3u8
-内乡综合,http://tvpull.dxhmt.cn:9081/tv/11325-1.m3u8
-淅川电视台,http://tvpull.dxhmt.cn:9081/tv/11326-1.m3u8
-唐河二套,http://tvpull.dxhmt.cn:9081/tv/11328-1.m3u8
 新野综合,http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8
-邓州新闻,http://tvpull.dxhmt.cn:9081/tv/11381-1.m3u8
 
 商丘新闻综合,video://https://static.hntv.tv/total/television/?id=224
 
-商丘新闻,http://help.lwfz.fun:8800/rtp/239.16.10.153:2000
-商丘公共,http://help.lwfz.fun:8800/rtp/239.16.10.168:2000
+商丘新闻综合,http://help.lwfz.fun:8800/rtp/239.16.10.153:2000
 商丘文体,http://help.lwfz.fun:8800/rtp/239.16.10.169:2000
 
-商丘新闻综合,http://hen.sohu.blog/hendx.php?id=sqxw
-商丘公共频道,http://hen-zb-dx-1.sohu.blog/rtp/239.16.10.168:2000
-商丘文体科教,http://hen-zb-dx-1.sohu.blog/rtp/239.16.10.169:2000
-睢县新闻综合,http://tvpull.dxhmt.cn:9081/tv/11422-1.m3u8
-虞城综合,http://tvpull.dxhmt.cn:9081/tv/11425-1.m3u8
 永城综合,http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8
 
 信阳新闻综合,video://https://static.hntv.tv/total/television/?id=225
 信阳新闻综合,http://rtmp.xytv.cn/live/514f8a62d467.m3u8
 信阳文旅,http://rtmp.xytv.cn/live/118cfcf8c6df.m3u8
-信阳新闻综合,http://hen.sohu.blog/hendx.php?id=xyxw
 
-浉河电视台,http://rtmp.xytv.cn/live/8b28047c9e6f.m3u8
-平桥电视台,http://rtmp.xytv.cn/live/b998c92c650c.m3u8
-罗山综合,http://tvpull.dxhmt.cn:9081/tv/11521-1.m3u8
-淮滨综合,http://tvpull.dxhmt.cn:9081/tv/11527-1.m3u8
-光山综合,http://tvpull.dxhmt.cn:9081/tv/11522-1.m3u8
-潢川综合,http://tvpull.dxhmt.cn:9081/tv/11526-1.m3u8
-固始综合,http://tvpull.dxhmt.cn:9081/tv/11525-1.m3u8
-新县综合,http://tvpull.dxhmt.cn:9081/tv/11523-1.m3u8
 
 周口新闻综合,video://https://static.hntv.tv/total/television/?id=226
 周口新闻综合,http://222.136.190.68:8081/live/6520562530090312540.m3u8
-周口新闻综合,http://hen.sohu.blog/hendx.php?id=zkxw
 周口公共,http://222.136.190.68:8081/live/8606202505932165833.m3u8
 周口教育,http://222.136.190.68:8081/live/2548854934748691151.m3u8
 
-扶沟综合频道,http://tvpull.dxhmt.cn:9081/tv/11621-1.m3u8
-西华综合,http://tvpull.dxhmt.cn:9081/tv/11622-1.m3u8
-郸城新闻综合,http://tvpull.dxhmt.cn:9081/tv/11625-1.m3u8
-太康综合,http://tvpull.dxhmt.cn:9081/tv/11627-1.m3u8
-鹿邑新闻,http://tvpull.dxhmt.cn:9081/tv/11628-1.m3u8
-沈丘综合,http://tvpull.dxhmt.cn:9081/tv/11624-1.m3u8
-项城新闻,http://tvpull.dxhmt.cn:9081/tv/11681-1.m3u8
 
 驻马店新闻综合,video://https://static.hntv.tv/total/television/?id=227
-驻马店新闻综合,http://hen.sohu.blog/hendx.php?id=zmdxw
-驻马店科教频道,http://hen-zb-dx-1.sohu.blog/rtp/239.16.10.171:2000
 
-西平综合,http://tvpull.dxhmt.cn:9081/tv/11721-1.m3u8
-上蔡综合,http://tvpull.dxhmt.cn:9081/tv/11722-1.m3u8
-平舆综合,http://tvpull.dxhmt.cn:9081/tv/11723-1.m3u8
-正阳一套,http://tvpull.dxhmt.cn:9081/tv/11724-1.m3u8
-确山新闻综合,http://tvpull.dxhmt.cn:9081/tv/11725-1.m3u8
-泌阳新闻综合,http://tvpull.dxhmt.cn:9081/tv/11726-1.m3u8
-遂平一套,http://tvpull.dxhmt.cn:9081/tv/11728-1.m3u8
-新蔡综合,http://tvpull.dxhmt.cn:9081/tv/11729-1.m3u8
 
 济源电视一套,video://https://static.hntv.tv/total/television/?id=228
 济源电视一套,http://tvpull.dxhmt.cn:9081/tv/19001-1.m3u8?zhend
@@ -549,16 +392,6 @@ CCTV17,webview://https://tv.CCTV.cn/live/cctv17
 
 
 『北✯京』V,#genre#
-北京文艺,webview://https://www.9kds.com/cn/bj.php?ch=2
-北京影视,webview://https://www.9kds.com/cn/bj.php?ch=3
-北京纪实科教,webview://https://www.9kds.com/cn/bj.php?ch=4
-北京财经,webview://https://www.9kds.com/cn/bj.php?ch=5
-北京新闻,webview://https://www.9kds.com/cn/bj.php?ch=6
-北京生活,webview://https://www.9kds.com/cn/bj.php?ch=7
-北京体育休闲,webview://https://www.9kds.com/cn/bj.php?ch=8
-卡酷少儿,webview://https://www.9kds.com/cn/bj.php?ch=9
-
-
 顺义综合频道,http://livebjsy.chinamcache.com/live/zb01.m3u8
 
 
@@ -570,14 +403,6 @@ CCTV17,webview://https://tv.CCTV.cn/live/cctv17
 都市频道,video://https://live.kankanews.com/huikan?id=4
 
 『安✯徽』V,#genre#
-安徽卫视,video://https://www.ahtv.cn/folder9000/folder20193?channelIndex=0
-经济生活,video://https://www.ahtv.cn/folder9000/folder20193?channelIndex=1
-综艺体育,video://https://www.ahtv.cn/folder9000/folder20193?channelIndex=2
-影视频道,video://https://www.ahtv.cn/folder9000/folder20193?channelIndex=3
-公共频道,video://https://www.ahtv.cn/folder9000/folder20193?channelIndex=4
-农业科教,video://https://www.ahtv.cn/folder9000/folder20193?channelIndex=5
-安徽国际,video://https://www.ahtv.cn/folder9000/folder20193?channelIndex=6
-安徽移动,video://https://www.ahtv.cn/folder9000/folder20193?channelIndex=7
 合肥新闻,video://https://app.hfbtc.cn/shows/2/1.html
 合肥新闻,webview://https://app.hfbtc.cn/shows/2/1.html
 合肥生活,video://https://app.hfbtc.cn/shows/2/2.html
@@ -1450,13 +1275,13 @@ JY新闻综合,http://123.207.224.130:123/sichuan/jy.php
 伊金霍洛旗综合频道,http://123.207.224.130:123/neimeng/yijin.php
 
 『新✯疆』V,#genre#
-新疆卫视,video://https://www.xjtvs.com.cn/column/tv/434
-新疆维语新闻综合,video://https://www.xjtvs.com.cn/column/tv/434?channelId=3
-新疆哈语新闻综合,video://https://www.xjtvs.com.cn/column/tv/434?channelId=4
-新疆汉语娱乐,video://https://www.xjtvs.com.cn/column/tv/434?channelId=16
-新疆汉语新闻,video://https://www.xjtvs.com.cn/column/tv/434?channelId=17
-新疆体育健康,video://https://www.xjtvs.com.cn/column/tv/434?channelId=21
-新疆少儿频道,video://https://www.xjtvs.com.cn/column/tv/434?channelId=23
+新疆卫视,video://https://www.xjtvs.com.cn/kds/index.shtml?channelId=1796194780222297
+新疆维语新闻综合,video://https://www.xjtvs.com.cn/kds/index.shtml?channelId=1796198395038215
+新疆哈语新闻综合,video://https://www.xjtvs.com.cn/kds/index.shtml?channelId=1796198598186207
+新疆汉语综艺,video://https://www.xjtvs.com.cn/kds/index.shtml?channelId=1796198758835382
+新疆维语影视,video://https://www.xjtvs.com.cn/kds/index.shtml?channelId=1796346588086230
+新疆汉语体育健康,video://https://www.xjtvs.com.cn/kds/index.shtml?channelId=1796346658871384
+新疆少儿频道,video://https://www.xjtvs.com.cn/kds/index.shtml?channelId=1796347244218006
 
 伊犁哈萨克,http://110.153.180.106:55555/out_3/index.m3u8
 新疆伊犁哈萨克,http://110.153.180.106:55555/out_3/index.m3u8
